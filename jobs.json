@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T14:08:10+00:00",
+ "generatedAt": "2026-12-19T19:49:49+00:00",
  "apifyAt": "2026-12-19T14:08:10+00:00",
  "counts": {
-  "Reed": 143,
-  "Jobicy": 68,
-  "We Work Remotely": 210,
-  "Collective": 213,
+  "Reed": 142,
+  "Jobicy": 67,
+  "We Work Remotely": 207,
+  "Collective": 216,
   "Himalayas": 50,
   "Indeed": 21,
   "Freelance-Informatique": 15,
@@ -30,23 +30,114 @@
   "Justjoin.it: no job data read from justjoin.it/job-offers/remote/devops (needs a custom parser or is blocked)",
   "Arc: no job data read from arc.dev/remote-jobs?q=devops (needs a custom parser or is blocked)",
   "Xebia Poland: HTTPError",
-  "ATS boards not found (remove from ATS_BOARDS): lever/kraken",
-  "Apify JobServe United Kingdom DevOps: HTTP 401 User was not found or authentication token is not valid"
+  "ATS boards not found (remove from ATS_BOARDS): lever/kraken"
  ],
  "jobs": [
   {
    "source": "Reed",
-   "id": "reed-57699214",
-   "title": "Software Engineer",
-   "company": "Matched Group",
-   "location": "Reading",
+   "id": "reed-57642577",
+   "title": "Senior Hosting Engineer",
+   "company": "Sanderson ",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "550.0–600.0 GBP",
+   "remoteHint": true,
+   "published": "02/12/2026",
+   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57642577",
+   "description": "Senior Hosting Engineer Location: Remote Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a hands-on engineering positi...",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57697967",
+   "title": "Lead Data Engineer",
+   "company": "Adecco ",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "700.0–725.0 GBP",
+   "remoteHint": false,
+   "published": "18/12/2026",
+   "url": "https://www.reed.co.uk/jobs/lead-data-engineer/57697967",
+   "description": "Lead Data Engineer 725 Daily inside IR35 4 contract initially (likely extension) Hybrid working London based Government Client *This role requires SC Clearance so please apply if you have live clearance or eligible to undergo the vetting process* Experience required 5+ years of experience in data engineering, with at least 2 years building production pipelines on AWS. Strong experience (hands on) with AWS glue Experience and exposure to medallio...",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-169979",
+   "title": "Senior Platform Engineer (Azure) | NDA (2-3 months contract)",
+   "company": "GT",
+   "location": "Europe",
    "contract": "Contract",
    "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-19T11:44:07+00:00",
+   "url": "https://jobicy.com/jobs/169979-senior-platform-engineer-azure-nda-2-3-months-contract",
+   "description": "GT was founded in 2019 by a former Apple, Nest, and Google executive. GT’s mission is to connect the world’s best talent with product careers offered by high-growth companies in the UK, USA, Canada, Germany, and the Netherlands. On behalf of our client, GT is looking for a Senior Platform Engineer interested in building cloud&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "id": "weworkremotely-the-nielsen-company-it-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "IT Support Specialist II",
+   "company": "The Nielsen Company",
+   "location": "USA Only",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "Sat, 19 Dec 2026 14:20:07 +0000",
+   "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-it-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "description": "Headquarters: Remote, NY, United States Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - wherever and whenever it’s consumed. Together, we are proudly rooted in our deep legacy as we stand at the forefront of the media revolution. When you join Nielsen, you will join a dynamic team committed to excellence, perseverance, and the ambition to make an impact together. We champion you, because when you succeed, we do too. We enable your best to power ou",
+   "country": "",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmxurtb1i99xc01cd6ix2bc0x",
+   "title": "Directeur de Programme – Migration AIX vers AWS / Modernisation Java & IA",
+   "company": "Anderson RH",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FREELANCE",
+   "salary": "",
    "remoteHint": false,
-   "published": "19/12/2026",
-   "url": "https://www.reed.co.uk/jobs/software-engineer/57699214",
-   "description": "Senior Software Engineer Tech - JavaScript, TypeScript, Angular, AWS Contract - 12 month FTC, start ASAP PAYE annual salary Why? PE backed SaaS Vendor Location - Berkshire office day 1 and quarterly You'll be joining a growing, private equity-backed SaaS business with ambitious plans for the future. This is an opportunity to make a genuine impact, work on an evolving technology platform and collaborate with people across the business (Product) r...",
-   "firstSeen": "2026-12-19T14:08:10+00:00"
+   "workPreferences": "[\"ON_SITE\"]",
+   "published": "2026-12-19T18:48:49.456Z",
+   "url": "https://www.collective.work/job/directeur-de-programme-migration-aix-vers-aws-modernisation-java-and-ia-swyt",
+   "description": "Contexte Notre client, un acteur majeur de l&#39;assurance, lance une transformation d&#39;ampleur de son parc applicatif dans le cadre de son programme stratégique « Move AIX to Linux ». Il s&#39;agit de migrer et de moderniser les applications aujourd&#39;hui hébergées sur des infrastructures AIX et WebSphere Application Server (WAS) vers des environnements Linux et AWS (EKS et EC2). Le programme vise aussi à réduire la dette technique et à moderniser le patrimoine Java historique. Le programme suit une trajectoire pluriannuelle. Il prévoit la migration de 8 à 10 applications par trimestre, pour une échéance globale fixée à fin 2028. Comme Directeur de Programme IT, vous pilotez cette tran",
+   "country": "",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmxuptfvf8z1701cp5yyg2eim",
+   "title": "Ingénieurs GitOps / DevOps",
+   "company": "Anderson RH",
+   "location": "{\"fullNameEnglish\": \"Karup, Denmark\", \"fullNameFrench\": \"Karup, Danemark\"}",
+   "contract": "FREELANCE",
+   "salary": "",
+   "remoteHint": false,
+   "workPreferences": "[\"ON_SITE\"]",
+   "published": "2026-12-19T17:52:56.483Z",
+   "url": "https://www.collective.work/job/ingenieurs-gitops-devops-lbud",
+   "description": "Contexte Dans le cadre d&#39;un projet d&#39;infrastructure IT au Danemark, nous recherchons deux Ingénieurs GitOps / DevOps Seniors. Vous aurez la charge de l&#39;automatisation des déploiements, de la gestion des pipelines CI/CD et de l&#39;optimisation des environnements DevOps. Missions Déployer et améliorer les pratiques GitOps ainsi que la gestion du code sous GitLab Concevoir, développer et maintenir les pipelines CI/CD afin d&#39;automatiser les déploiements Automatiser le provisionnement et la configuration des infrastructures avec Terraform, OpenTofu et Ansible Administrer et maintenir les environnements conteneurisés : Kubernetes, OpenShift, Tanzu, Docker et Helm Développer des sc",
+   "country": "",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmxukrqif87lu01e45xtoasxa",
+   "title": "Expert sécurité des conteneurs – OpenShift / Kubernetes ",
+   "company": "Anderson RH",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FREELANCE",
+   "salary": "",
+   "remoteHint": true,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-19T15:31:38.878Z",
+   "url": "https://www.collective.work/job/expert-securite-des-conteneurs-openshift-kubernetes-rvzf",
+   "description": "Contexte Pour le compte d&#39;un grand groupe bancaire, nous recherchons un(e) expert(e) en sécurité des conteneurs. Vous intégrerez l&#39;équipe sécurité de la DSI, chargée de définir les règles de sécurité, de mettre en œuvre les contrôles et de valider les architectures des plateformes de conteneurs. Le groupe a fait le choix d&#39;une stratégie « conteneurs first » et l&#39;activité connaît une forte croissance. ⚠️ Il ne s&#39;agit pas d&#39;un poste DevOps. L&#39;équipe intervient en tant qu&#39;experte sécurité auprès des équipes de développement, d&#39;exploitation et cloud, et porte les décisions relatives aux risques cyber. Missions Sécuriser et durcir les plateformes d&#39;orchestr",
+   "country": "",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
   },
   {
    "source": "Reed",
@@ -60,6 +151,20 @@
    "published": "19/12/2026",
    "url": "https://www.reed.co.uk/jobs/software-developer/57699213",
    "description": "Senior Software Developer Tech - JavaScript, TypeScript, Angular, AWS Contract - 12 month FTC, start ASAP PAYE annual salary Why? PE backed SaaS Vendor Location - Berkshire office day 1 and quarterly You'll be joining a growing, private equity-backed SaaS business with ambitious plans for the future. This is an opportunity to make a genuine impact, work on an evolving technology platform and collaborate with people across the business (Product) ...",
+   "firstSeen": "2026-12-19T14:08:10+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57699214",
+   "title": "Software Engineer",
+   "company": "Matched Group",
+   "location": "Reading",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "19/12/2026",
+   "url": "https://www.reed.co.uk/jobs/software-engineer/57699214",
+   "description": "Senior Software Engineer Tech - JavaScript, TypeScript, Angular, AWS Contract - 12 month FTC, start ASAP PAYE annual salary Why? PE backed SaaS Vendor Location - Berkshire office day 1 and quarterly You'll be joining a growing, private equity-backed SaaS business with ambitious plans for the future. This is an opportunity to make a genuine impact, work on an evolving technology platform and collaborate with people across the business (Product) r...",
    "firstSeen": "2026-12-19T14:08:10+00:00"
   },
   {
@@ -103,21 +208,6 @@
    "remoteHint": true,
    "published": "Sat, 19 Dec 2026 13:40:07 +0000",
    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers dr",
-   "country": "",
-   "firstSeen": "2026-12-19T14:08:10+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-crowdstrike-partner-event-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Partner Event Manager (Remote)",
-   "company": "CrowdStrike",
-   "location": "USA Only",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Sat, 19 Dec 2026 13:20:08 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/crowdstrike-partner-event-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers dr",
    "country": "",
    "firstSeen": "2026-12-19T14:08:10+00:00"
@@ -198,6 +288,21 @@
    "description": "This contract Senior Software Engineer role joins an established five-person engineering team delivering high-priority platform simplification initiatives. The engineer takes on tasks that block large projects, most often production migrations, and at times embeds on another team to complete core project tasks. The work is very hands-on, mainly Java backend development with occasional front-end work. Enterprise experience strongly preferred. Key Responsibilities Execute tasks that block large projects, most often migrations, and embed on another team when needed to complete core project tasks. Complete and roll out assigned tasks for the active project. Deliver tested, production-ready merge",
    "country": "",
    "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-19T14:08:10+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "id": "weworkremotely-crowdstrike-partner-event-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Partner Event Manager (Remote)",
+   "company": "CrowdStrike",
+   "location": "USA Only",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "Sat, 19 Dec 2026 13:20:08 +0000",
+   "url": "https://weworkremotely.com/remote-jobs/crowdstrike-partner-event-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers dr",
+   "country": "",
    "firstSeen": "2026-12-19T14:08:10+00:00"
   },
   {
@@ -1112,6 +1217,20 @@
    "firstSeen": "2026-12-17T15:04:02+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57625229",
+   "title": "Senior Hosting Engineer",
+   "company": "Sanderson ",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "550.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "30/11/2026",
+   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57625229",
+   "description": "Senior Hosting Engineer Location: London (2 days per week onsite) Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a ha...",
+   "firstSeen": "2026-12-17T15:04:02+00:00"
+  },
+  {
    "source": "Jobicy",
    "id": "jobicy-169601",
    "title": "Principal DevOps Engineer",
@@ -1154,20 +1273,6 @@
    "url": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: London Job Summary&nbsp; The Red Hat Sales team is looking for a Strategic Account Executive to join us in the UK. Based in the South East, in this role you will be responsible for retaining and growing sales within the UK Public Sector vertical focused on sell-to Defence Primes. In this role you will be responsible for helping our customers and partners make business and IT transformations using Red Hat services and solutions. As a Strategic Account Executive, you will gain an understanding of our customers’ processes, needs, and challenges while promoting the value of Red Hat’s solutions and how they can deliver value to the customer.&nbsp; What you will do: Be responsible fo",
    "country": "",
-   "firstSeen": "2026-12-17T15:04:02+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57625229",
-   "title": "Senior Hosting Engineer",
-   "company": "Sanderson ",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "550.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "30/11/2026",
-   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57625229",
-   "description": "Senior Hosting Engineer Location: London (2 days per week onsite) Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a ha...",
    "firstSeen": "2026-12-17T15:04:02+00:00"
   },
   {
@@ -3880,6 +3985,34 @@
    "firstSeen": "2026-12-10T19:40:01+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57671182",
+   "title": "Software Engineer (Backend)",
+   "company": "Kennedy Pearce Consulting",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "350.0–550.0 GBP",
+   "remoteHint": true,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/software-engineer-backend/57671182",
+   "description": "Backend Engineer (Python / FastAPI) | Outside IR35 Remote with London team meetups · Initial three-month contract · ASAP start I'm recruiting for a 15-person AI company that builds digital twins of audiences and communities. Its platform helps organisations simulate how different groups might respond to campaigns, messaging or policy changes. You'll build and maintain the Python services and APIs that power the platform, working with data scient...",
+   "firstSeen": "2026-12-10T19:40:01+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57669559",
+   "title": "Nutanix Infrastructure Engineer",
+   "company": "VIQU IT Recruitment",
+   "location": "RH11RB",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
+   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
+   "firstSeen": "2026-12-10T19:40:01+00:00"
+  },
+  {
    "source": "Working Nomads",
    "id": "workingnomads-2087124",
    "title": "Senior DevOps Engineer",
@@ -4195,20 +4328,6 @@
    "firstSeen": "2026-12-10T19:40:01+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57671182",
-   "title": "Software Engineer (Backend)",
-   "company": "Kennedy Pearce Consulting",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "350.0–550.0 GBP",
-   "remoteHint": true,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/software-engineer-backend/57671182",
-   "description": "Backend Engineer (Python / FastAPI) | Outside IR35 Remote with London team meetups · Initial three-month contract · ASAP start I'm recruiting for a 15-person AI company that builds digital twins of audiences and communities. Its platform helps organisations simulate how different groups might respond to campaigns, messaging or policy changes. You'll build and maintain the Python services and APIs that power the platform, working with data scient...",
-   "firstSeen": "2026-12-10T19:40:01+00:00"
-  },
-  {
    "source": "Jobicy",
    "id": "jobicy-168264",
    "title": "Customer Reliability Engineer - Infrastructure - Ireland",
@@ -4250,20 +4369,6 @@
    "published": "10/12/2026",
    "url": "https://www.reed.co.uk/jobs/devops-engineer-sc-cleared/57670254",
    "description": "Your new company I'm looking for an experienced DevOps Engineer who is actively SC Cleared. This role is to be based on-site in Telford 2 days a week. The duration of the role is 6 months and the rate is 600 per day inside IR35. Please note - active SC clearance is required for this role. Your new role The 3 Essentials are essential. A solid background in Linux/Unix support Oracle SQL &amp; PL/SQL (Oracle) experience/expertise (Stored Procedures...",
-   "firstSeen": "2026-12-10T19:40:01+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57669559",
-   "title": "Nutanix Infrastructure Engineer",
-   "company": "VIQU IT Recruitment",
-   "location": "RH11RB",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
-   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
    "firstSeen": "2026-12-10T19:40:01+00:00"
   },
   {
@@ -5996,20 +6101,6 @@
    "firstSeen": "2026-12-08T10:55:09+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57619220",
-   "title": "Systems / Infrastructure Engineer",
-   "company": "Michael Page Technology",
-   "location": "EC2N1AP",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "27/11/2026",
-   "url": "https://www.reed.co.uk/jobs/systems-infrastructure-engineer/57619220",
-   "description": "As a Systems / Infrastructure Engineer in London, you will shape technology solutions for a Financial Services organisation, helping its systems work reliably and meet business needs. You will work across the Technology department to define clear system designs and guide their delivery. (MUST BE FLUENT IN MANDARIN) Client Details The organisation operates in Financial Services in London. Description Experience with Active Directory infrastructur...",
-   "firstSeen": "2026-12-08T10:55:09+00:00"
-  },
-  {
    "source": "We Work Remotely",
    "id": "weworkremotely-intermedia-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Application Security Engineer",
@@ -6082,6 +6173,20 @@
    "url": "https://weworkremotely.com/remote-jobs/ping-identity-vp-sales-uki?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: UK - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.&nbsp; W",
    "country": "",
+   "firstSeen": "2026-12-08T10:55:09+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57619220",
+   "title": "Systems / Infrastructure Engineer",
+   "company": "Michael Page Technology",
+   "location": "EC2N1AP",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "27/11/2026",
+   "url": "https://www.reed.co.uk/jobs/systems-infrastructure-engineer/57619220",
+   "description": "As a Systems / Infrastructure Engineer in London, you will shape technology solutions for a Financial Services organisation, helping its systems work reliably and meet business needs. You will work across the Technology department to define clear system designs and guide their delivery. (MUST BE FLUENT IN MANDARIN) Client Details The organisation operates in Financial Services in London. Description Experience with Active Directory infrastructur...",
    "firstSeen": "2026-12-08T10:55:09+00:00"
   },
   {
@@ -7381,6 +7486,20 @@
    "firstSeen": "2026-12-07T08:04:06+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57630869",
+   "title": "Junior Data Engineer",
+   "company": "Robert Half",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "01/12/2026",
+   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
+   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
+   "firstSeen": "2026-12-06T22:46:56+00:00"
+  },
+  {
    "source": "We Work Remotely",
    "id": "weworkremotely-sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Senior Security Engineer, Network & Zero Trust",
@@ -7454,20 +7573,6 @@
    "description": "Are you a software engineer with deep infrastructure expertise and a systems-level mindset eager to shape the future of AI? Large-scale language models are increasingly responsible for reasoning about real-world systems, cloud architectures, and performance-critical infrastructure. With high-quality expert training data, tomorrow’s AI can better design, evaluate, and operate complex software systems at scale. That training data begins with you. We’re looking for SWE Infrastructure Specialists fluent in JavaScript, TypeScript, and Python who specialize in systems thinking, software and infrastructure architecture, performance optimization, and quality engineering. You’ll challenge advanced la",
    "country": "",
    "via": "Himalayas (himalayas.app)",
-   "firstSeen": "2026-12-06T22:46:56+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57630869",
-   "title": "Junior Data Engineer",
-   "company": "Robert Half",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "01/12/2026",
-   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
-   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
    "firstSeen": "2026-12-06T22:46:56+00:00"
   },
   {
@@ -7790,20 +7895,6 @@
    "firstSeen": "2026-12-06T01:40:48+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57653178",
-   "title": "Cyber Security Engineer",
-   "company": "Certain Advantage",
-   "location": "SG12DA",
-   "contract": "Contract",
-   "salary": "92.11–92.11 GBP",
-   "remoteHint": false,
-   "published": "05/12/2026",
-   "url": "https://www.reed.co.uk/jobs/cyber-security-engineer/57653178",
-   "description": "World Class Defence Organisation is currently looking to recruit a Cyber Security Engineer subcontractor on an initial 24 month contract. People from a background working as a Cyber Security Engineer, SOC Engineer, SOC Analyst, Senior SOC Analyst, Cyber Security Analyst, Security Operations Engineer, SIEM Engineer, SIEM Analyst, Threat Detection Engineer, Security Infrastructure Engineer would be well suited to this position. Rate: 92.11 per hou...",
-   "firstSeen": "2026-12-05T17:12:45+00:00"
-  },
-  {
    "source": "We Work Remotely",
    "id": "weworkremotely-vetsez-director-of-ai-automation-remote-opportunitiy?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Director of AI Automation (Remote Opportunitiy)",
@@ -7878,36 +7969,6 @@
    "description": "Project Overview We are sorcing experienced technical specialists in Kubernetes to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks are technically rigorous, practical, and highly accurate within your specific area of expertise. Project Deliverables &amp; Scope Task Evaluation: Assess whether Kubernetes tasks are technically accurate, realistic, solvable, reproducible, and supported by reliable tests and evaluation criteria. Technical Auditing &amp; Feedback: Provide clear, actionable feedback on any identified orchestration issues, configuration bugs, or logic errors within the tasks. Required Expertise Demons",
    "country": "",
    "via": "Himalayas (himalayas.app)",
-   "firstSeen": "2026-12-05T17:12:45+00:00"
-  },
-  {
-   "source": "Jobicy",
-   "id": "jobicy-167553",
-   "title": "AI DevOps Engineer",
-   "company": "Lingaro",
-   "location": "Poland",
-   "contract": "Full-Time",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-05T11:43:56+00:00",
-   "url": "https://jobicy.com/jobs/167553-ai-devops-engineer",
-   "description": "Seeking a Lead AI DevOps Engineer to oversee design and delivery of advanced AI/ML/GenAI solutions. The role combines cloud engineering and automation with hands-on leadership in deploying and integrating LLM/SLM models into enterprise applications, ensuring security, scalability, and operational excellence. Tasks: The person will act as a senior member of the Data Science &amp; AI&hellip;",
-   "country": "",
-   "firstSeen": "2026-12-05T17:12:45+00:00"
-  },
-  {
-   "source": "Jobicy",
-   "id": "jobicy-167504",
-   "title": "Lead Data Platform Engineer - SC cleared",
-   "company": "Aker Systems",
-   "location": "UK",
-   "contract": "Full-Time",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-05T10:36:53+00:00",
-   "url": "https://jobicy.com/jobs/167504-lead-data-platform-engineer-sc-cleared",
-   "description": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the enterprise. Our proprietary technology solutions drive performance and reduce costs while helping our clients to&hellip;",
-   "country": "",
    "firstSeen": "2026-12-05T17:12:45+00:00"
   },
   {
@@ -9425,66 +9486,6 @@
    "firstSeen": "2026-12-05T07:42:36+00:00"
   },
   {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-circleci-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Staff Software Engineer",
-   "company": "CircleCI",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Thu, 19 Nov 2026 18:31:40 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: Canada (Remote), United States (Remote), United Kingdom (Remote) Mexico City, Mexico - Hybrid About CircleCI Engineering CI/CD has been solved. Now it's being reinvented. AI agents don't just run pipelines. They write code, trigger builds, interpret failures, and propose fixes. The interfaces that developers use to understand and trust that work don't exist yet. We're building them. At CircleCI, our guiding principles aren't posters on a wall. We learn fast: we run experiments, accept failure, and scale what works. We think like the customer: every decision connects back to the developer sitting in front of a failing build at 2 am. We own the outcome: not just our slice of it, ",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-prove-site-reliability-engineer-sr-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Site Reliability Engineer, Sr. Site Reliability Engineer",
-   "company": "Prove",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Thu, 19 Nov 2026 18:31:23 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/prove-site-reliability-engineer-sr-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: United States (Remote) About Prove&nbsp; As the world moves to a mobile-first economy, businesses need to modernize how they acquire, engage with and enable consumers. Prove’s phone-centric identity tokenization and passive cryptographic authentication solutions reduce friction, enhance security and privacy across all digital channels, and accelerate revenues while reducing operating expenses and fraud losses. Over 1,000 enterprise customers use Prove’s platform to process 20 billion customer requests annually across industries, including banking, lending, healthcare, gaming, crypto, e-commerce, marketplaces, and payments. For the latest updates from Prove, follow us on LinkedI",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-dropbox-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Application Security Engineer",
-   "company": "Dropbox",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Thu, 19 Nov 2026 18:31:14 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/dropbox-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: Remote - US: Select locations Role Description As part of the Product Security Engineering team, you’ll focus on reducing risk at scale by building the security infrastructure, automation, and tooling that empowers engineers to ship secure products with confidence. We work closely with engineering and product teams throughout the software development lifecycle (SDLC), embedding secure-by-default practices and delivering scalable solutions. Product Security Engineers create impact by implementing security tooling, writing custom security rules, and building frameworks that address broad classes of vulnerabilities. In addition to proactive development, we support teams through th",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-gemini-senior-manager-platform-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Manager, Platform Security",
-   "company": "Gemini",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Thu, 19 Nov 2026 18:30:55 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/gemini-senior-manager-platform-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fai",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
    "source": "Himalayas",
    "id": "himalayas-https-himalayas-app-companies-high-5-games-jobs-b2b-technical-project-manager",
    "title": "B2B Technical Project Manager",
@@ -9806,20 +9807,6 @@
    "firstSeen": "2026-12-02T13:52:09+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57632003",
-   "title": "Data Test Engineer",
-   "company": "Sanderson ",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "450.0–500.0 GBP",
-   "remoteHint": false,
-   "published": "01/12/2026",
-   "url": "https://www.reed.co.uk/jobs/data-test-engineer/57632003",
-   "description": "Data Test Engineer - SC Cleared Up to 500 per day - Inside IR35 6-month contract with scope to extend Wiltshire - 2x days a week I am currently working with a business who require a Data Test Engineer to assure quality, reliability, integrity and performance of enterprise data platforms. Clearance: Active SC Clearance is highly desirable. Otherwise, candidates must be eligible and willing to obtain it. Key Responsibilities Design and execute tes...",
-   "firstSeen": "2026-12-02T13:52:09+00:00"
-  },
-  {
    "source": "Himalayas",
    "id": "himalayas-teez-technology-jobs-rust-architect-backend-developer-remote-contract-2925110888",
    "title": "Rust Architect / Backend Developer | Remote - Contract",
@@ -10127,20 +10114,6 @@
    "published": "27/11/2026",
    "url": "https://www.reed.co.uk/jobs/azure-databricks-platform-engineer-remote/57620000",
    "description": "I'm currently recruiting for a Platform Engineer role with a market-leading analytics consultancy. Required skills: 5+ years professional experience in Platform/infrastructure engineering roles Terraform for Azure infrastructure as code GitHub Actions &amp; CI/CD principles Azure Private Link &amp; Private Link Service Expert knowledge of Databricks &amp; Unity Catalog for data governance (must have) Azure Policy &amp; compliance enforcement Loc...",
-   "firstSeen": "2026-11-28T00:02:04+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57558883",
-   "title": "Lead Databricks Engineer",
-   "company": "Harnham - Data & Analytics Recruitment",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "700.0–800.0 GBP",
-   "remoteHint": false,
-   "published": "11/11/2026",
-   "url": "https://www.reed.co.uk/jobs/lead-databricks-engineer/57558883",
-   "description": "Lead Databricks Engineer 700 - 800 per day London, This freelance opportunity offers the chance to shape the future-state data platform for a large, complex financial services organisation. The focus is on moving from slow, batch-based analytics towards a more modern, streaming-led architecture, with clear ownership over data vision, use cases, and delivery direction. The Company They are a well-established organisation operating at scale within...",
    "firstSeen": "2026-11-28T00:02:04+00:00"
   },
   {
@@ -11021,20 +10994,6 @@
   },
   {
    "source": "Reed",
-   "id": "reed-57561513",
-   "title": "Google Cloud Platform (GCP) Architect role",
-   "company": "Diana Duggan UK Limited",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "400.0–400.0 GBP",
-   "remoteHint": false,
-   "published": "12/11/2026",
-   "url": "https://www.reed.co.uk/jobs/google-cloud-platform-gcp-architect-role/57561513",
-   "description": "We are supporting our client, one of the Big Four, with an experienced Google Cloud Platform (GCP) Architect role, to join a cloud programme for a Tier 1 bank, based in Glasgow. Role: Google Cloud Platform (GCP) Architect role Day rate: 400 per day (inside IR35) Pay framework: Umbrella Company Location: London - 4 days a week in office, 1 day working from home. Duration: 6 months initially (with potential extension) Contract Start Date: Immediat...",
-   "firstSeen": "2026-11-12T16:48:04+00:00"
-  },
-  {
-   "source": "Reed",
    "id": "reed-57562460",
    "title": "Software Engineer",
    "company": "Advanced Resource Managers Limited",
@@ -11045,6 +11004,20 @@
    "published": "12/11/2026",
    "url": "https://www.reed.co.uk/jobs/software-engineer/57562460",
    "description": "Software Engineer 12 month contract Can be based in Newcastle or Guildford Offering up to 70ph Inside IR35 Do you have experience with Java? Do you have experience with Kubernetes or Red Hat OpenShift? Do you want to work with an industry-leading company? If your answer to these is yes, then this could be the role for you! As the Software Engineer, you will be working alongside a market-leading Defence and Aerospace company who are constantly gr...",
+   "firstSeen": "2026-11-12T16:48:04+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57561513",
+   "title": "Google Cloud Platform (GCP) Architect role",
+   "company": "Diana Duggan UK Limited",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "400.0–400.0 GBP",
+   "remoteHint": false,
+   "published": "12/11/2026",
+   "url": "https://www.reed.co.uk/jobs/google-cloud-platform-gcp-architect-role/57561513",
+   "description": "We are supporting our client, one of the Big Four, with an experienced Google Cloud Platform (GCP) Architect role, to join a cloud programme for a Tier 1 bank, based in Glasgow. Role: Google Cloud Platform (GCP) Architect role Day rate: 400 per day (inside IR35) Pay framework: Umbrella Company Location: London - 4 days a week in office, 1 day working from home. Duration: 6 months initially (with potential extension) Contract Start Date: Immediat...",
    "firstSeen": "2026-11-12T16:48:04+00:00"
   },
   {

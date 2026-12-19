@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T19:49:49+00:00",
+ "generatedAt": "2026-12-19T23:00:00+00:00",
  "apifyAt": "2026-12-19T14:08:10+00:00",
  "counts": {
-  "Reed": 142,
+  "Reed": 145,
+  "Collective": 217,
   "Jobicy": 67,
   "We Work Remotely": 207,
-  "Collective": 216,
   "Himalayas": 50,
   "Indeed": 21,
   "Freelance-Informatique": 15,
@@ -35,6 +35,64 @@
  "jobs": [
   {
    "source": "Reed",
+   "id": "reed-57558883",
+   "title": "Lead Databricks Engineer",
+   "company": "Harnham - Data & Analytics Recruitment",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "700.0–800.0 GBP",
+   "remoteHint": false,
+   "published": "11/11/2026",
+   "url": "https://www.reed.co.uk/jobs/lead-databricks-engineer/57558883",
+   "description": "Lead Databricks Engineer 700 - 800 per day London, This freelance opportunity offers the chance to shape the future-state data platform for a large, complex financial services organisation. The focus is on moving from slow, batch-based analytics towards a more modern, streaming-led architecture, with clear ownership over data vision, use cases, and delivery direction. The Company They are a well-established organisation operating at scale within...",
+   "firstSeen": "2026-12-19T23:00:00+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57632003",
+   "title": "Data Test Engineer",
+   "company": "Sanderson ",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "450.0–500.0 GBP",
+   "remoteHint": false,
+   "published": "01/12/2026",
+   "url": "https://www.reed.co.uk/jobs/data-test-engineer/57632003",
+   "description": "Data Test Engineer - SC Cleared Up to 500 per day - Inside IR35 6-month contract with scope to extend Wiltshire - 2x days a week I am currently working with a business who require a Data Test Engineer to assure quality, reliability, integrity and performance of enterprise data platforms. Clearance: Active SC Clearance is highly desirable. Otherwise, candidates must be eligible and willing to obtain it. Key Responsibilities Design and execute tes...",
+   "firstSeen": "2026-12-19T23:00:00+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57653178",
+   "title": "Cyber Security Engineer",
+   "company": "Certain Advantage",
+   "location": "SG12DA",
+   "contract": "Contract",
+   "salary": "92.11–92.11 GBP",
+   "remoteHint": false,
+   "published": "05/12/2026",
+   "url": "https://www.reed.co.uk/jobs/cyber-security-engineer/57653178",
+   "description": "World Class Defence Organisation is currently looking to recruit a Cyber Security Engineer subcontractor on an initial 24 month contract. People from a background working as a Cyber Security Engineer, SOC Engineer, SOC Analyst, Senior SOC Analyst, Cyber Security Analyst, Security Operations Engineer, SIEM Engineer, SIEM Analyst, Threat Detection Engineer, Security Infrastructure Engineer would be well suited to this position. Rate: 92.11 per hou...",
+   "firstSeen": "2026-12-19T23:00:00+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmxuwln009xxu01f9e3oyhl3p",
+   "title": "Chef de projet sur une opération de refonte ou de replatforming",
+   "company": "Anderson RH",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FULL_TIME",
+   "salary": "",
+   "remoteHint": false,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-19T21:02:49.783Z",
+   "url": "https://www.collective.work/job/chef-de-projet-sur-une-operation-de-refonte-ou-de-replatforming-hkbm",
+   "description": "Contexte Nous recherchons pour l&#39;un de nos clients un Chef de projet pour piloter une opération de refonte ou de replatforming. Missions Conduite du changement : accompagner la Direction du Programme dans sa communication auprès des équipes Clearing sur le plan de transformation de l&#39;activité. Agilité : mettre en place et animer les cérémonies agiles (Scrum, Scrumban, sprints, rétrospectives, etc.). Facilitation : faciliter les travaux au quotidien, repérer les blocages et lancer les alertes. Amélioration continue : faire évoluer les processus en continu. Pilotage : mettre en place les outils de suivi et de partage (indicateurs, tableaux de bord). Engagement des équipes : contribuer ",
+   "country": "",
+   "firstSeen": "2026-12-19T23:00:00+00:00"
+  },
+  {
+   "source": "Reed",
    "id": "reed-57642577",
    "title": "Senior Hosting Engineer",
    "company": "Sanderson ",
@@ -45,20 +103,6 @@
    "published": "02/12/2026",
    "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57642577",
    "description": "Senior Hosting Engineer Location: Remote Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a hands-on engineering positi...",
-   "firstSeen": "2026-12-19T19:49:49+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57697967",
-   "title": "Lead Data Engineer",
-   "company": "Adecco ",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "700.0–725.0 GBP",
-   "remoteHint": false,
-   "published": "18/12/2026",
-   "url": "https://www.reed.co.uk/jobs/lead-data-engineer/57697967",
-   "description": "Lead Data Engineer 725 Daily inside IR35 4 contract initially (likely extension) Hybrid working London based Government Client *This role requires SC Clearance so please apply if you have live clearance or eligible to undergo the vetting process* Experience required 5+ years of experience in data engineering, with at least 2 years building production pipelines on AWS. Strong experience (hands on) with AWS glue Experience and exposure to medallio...",
    "firstSeen": "2026-12-19T19:49:49+00:00"
   },
   {
@@ -141,17 +185,17 @@
   },
   {
    "source": "Reed",
-   "id": "reed-57699213",
-   "title": "Software Developer",
-   "company": "Matched Group",
-   "location": "Reading",
+   "id": "reed-57697967",
+   "title": "Lead Data Engineer",
+   "company": "Adecco ",
+   "location": "London",
    "contract": "Contract",
-   "salary": "",
+   "salary": "700.0–725.0 GBP",
    "remoteHint": false,
-   "published": "19/12/2026",
-   "url": "https://www.reed.co.uk/jobs/software-developer/57699213",
-   "description": "Senior Software Developer Tech - JavaScript, TypeScript, Angular, AWS Contract - 12 month FTC, start ASAP PAYE annual salary Why? PE backed SaaS Vendor Location - Berkshire office day 1 and quarterly You'll be joining a growing, private equity-backed SaaS business with ambitious plans for the future. This is an opportunity to make a genuine impact, work on an evolving technology platform and collaborate with people across the business (Product) ...",
-   "firstSeen": "2026-12-19T14:08:10+00:00"
+   "published": "18/12/2026",
+   "url": "https://www.reed.co.uk/jobs/lead-data-engineer/57697967",
+   "description": "Lead Data Engineer 725 Daily inside IR35 4 contract initially (likely extension) Hybrid working London based Government Client *This role requires SC Clearance so please apply if you have live clearance or eligible to undergo the vetting process* Experience required 5+ years of experience in data engineering, with at least 2 years building production pipelines on AWS. Strong experience (hands on) with AWS glue Experience and exposure to medallio...",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
   },
   {
    "source": "Reed",
@@ -165,6 +209,20 @@
    "published": "19/12/2026",
    "url": "https://www.reed.co.uk/jobs/software-engineer/57699214",
    "description": "Senior Software Engineer Tech - JavaScript, TypeScript, Angular, AWS Contract - 12 month FTC, start ASAP PAYE annual salary Why? PE backed SaaS Vendor Location - Berkshire office day 1 and quarterly You'll be joining a growing, private equity-backed SaaS business with ambitious plans for the future. This is an opportunity to make a genuine impact, work on an evolving technology platform and collaborate with people across the business (Product) r...",
+   "firstSeen": "2026-12-19T14:08:10+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57699213",
+   "title": "Software Developer",
+   "company": "Matched Group",
+   "location": "Reading",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "19/12/2026",
+   "url": "https://www.reed.co.uk/jobs/software-developer/57699213",
+   "description": "Senior Software Developer Tech - JavaScript, TypeScript, Angular, AWS Contract - 12 month FTC, start ASAP PAYE annual salary Why? PE backed SaaS Vendor Location - Berkshire office day 1 and quarterly You'll be joining a growing, private equity-backed SaaS business with ambitious plans for the future. This is an opportunity to make a genuine impact, work on an evolving technology platform and collaborate with people across the business (Product) ...",
    "firstSeen": "2026-12-19T14:08:10+00:00"
   },
   {
@@ -368,6 +426,20 @@
    "firstSeen": "2026-12-19T05:08:13+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57690304",
+   "title": "Senior Technical Consultant (Experimentation)",
+   "company": "Harnham - Data & Analytics Recruitment",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "400.0–400.0 GBP",
+   "remoteHint": false,
+   "published": "16/12/2026",
+   "url": "https://www.reed.co.uk/jobs/senior-technical-consultant-experimentation/57690304",
+   "description": "Senior Technical Consultant (Experimentation) Location: Hybrid Contract: Initial 3 months, with potential extensions Day Rate: ~ 400/day An exciting opportunity for a Senior Technical Consultant to lead the technical delivery of an enterprise-scale experimentation programme. This contract is ideal for an experienced full-stack engineer with strong expertise in A/B testing, server-side experimentation and experimentation platform implementation. ...",
+   "firstSeen": "2026-12-18T20:31:01+00:00"
+  },
+  {
    "source": "We Work Remotely",
    "id": "weworkremotely-equinix-principal-engineer-product-software?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Principal Engineer, Product Software",
@@ -428,20 +500,6 @@
    "url": "https://www.collective.work/job/citizen-dev-lead-eklw",
    "description": "Contexte et objectif Le Citizen Development Lead gère l'activité de citizen development de l'organisation. Il promeut Power Automate et Power Apps pour automatiser les tâches répétitives, anime une communauté de citizen developers, administre la plateforme low-code et en suit l'impact par des indicateurs. Prestations attendues Promouvoir Power Automate et Power Apps pour automatiser les tâches répétitives Animer une communauté de citizen developers : ateliers, formations, partage de cas d'usage Administrer la plateforme Power Platform Suivre l'impact de la démarche par un reporting et des KPI d'adoption Perimetre du role Le rôle couvre la gestion complète de l'activité de citizen development",
    "country": "",
-   "firstSeen": "2026-12-18T20:31:01+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57690304",
-   "title": "Senior Technical Consultant (Experimentation)",
-   "company": "Harnham - Data & Analytics Recruitment",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "400.0–400.0 GBP",
-   "remoteHint": false,
-   "published": "16/12/2026",
-   "url": "https://www.reed.co.uk/jobs/senior-technical-consultant-experimentation/57690304",
-   "description": "Senior Technical Consultant (Experimentation) Location: Hybrid Contract: Initial 3 months, with potential extensions Day Rate: ~ 400/day An exciting opportunity for a Senior Technical Consultant to lead the technical delivery of an enterprise-scale experimentation programme. This contract is ideal for an experienced full-stack engineer with strong expertise in A/B testing, server-side experimentation and experimentation platform implementation. ...",
    "firstSeen": "2026-12-18T20:31:01+00:00"
   },
   {
@@ -3999,20 +4057,6 @@
    "firstSeen": "2026-12-10T19:40:01+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57669559",
-   "title": "Nutanix Infrastructure Engineer",
-   "company": "VIQU IT Recruitment",
-   "location": "RH11RB",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
-   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
-   "firstSeen": "2026-12-10T19:40:01+00:00"
-  },
-  {
    "source": "Working Nomads",
    "id": "workingnomads-2087124",
    "title": "Senior DevOps Engineer",
@@ -4280,6 +4324,20 @@
    "url": "https://weworkremotely.com/remote-jobs/veriforce-senior-data-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: Remote, United States At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing, and compliance while providing powerful analytics and insights. Beyond software, we offer expert support, training, and consulting so our clients can operate with confidence. Together, we’re making workplaces safer every day. Veriforce is seeking a Senior Data Scientist to own the delivery of high-impact machine learning solutions, from problem definition through to production. You will work independent",
    "country": "",
+   "firstSeen": "2026-12-10T19:40:01+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57669559",
+   "title": "Nutanix Infrastructure Engineer",
+   "company": "VIQU IT Recruitment",
+   "location": "RH11RB",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
+   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
    "firstSeen": "2026-12-10T19:40:01+00:00"
   },
   {
@@ -6101,6 +6159,20 @@
    "firstSeen": "2026-12-08T10:55:09+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57619220",
+   "title": "Systems / Infrastructure Engineer",
+   "company": "Michael Page Technology",
+   "location": "EC2N1AP",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "27/11/2026",
+   "url": "https://www.reed.co.uk/jobs/systems-infrastructure-engineer/57619220",
+   "description": "As a Systems / Infrastructure Engineer in London, you will shape technology solutions for a Financial Services organisation, helping its systems work reliably and meet business needs. You will work across the Technology department to define clear system designs and guide their delivery. (MUST BE FLUENT IN MANDARIN) Client Details The organisation operates in Financial Services in London. Description Experience with Active Directory infrastructur...",
+   "firstSeen": "2026-12-08T10:55:09+00:00"
+  },
+  {
    "source": "We Work Remotely",
    "id": "weworkremotely-intermedia-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Application Security Engineer",
@@ -6173,20 +6245,6 @@
    "url": "https://weworkremotely.com/remote-jobs/ping-identity-vp-sales-uki?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: UK - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.&nbsp; W",
    "country": "",
-   "firstSeen": "2026-12-08T10:55:09+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57619220",
-   "title": "Systems / Infrastructure Engineer",
-   "company": "Michael Page Technology",
-   "location": "EC2N1AP",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "27/11/2026",
-   "url": "https://www.reed.co.uk/jobs/systems-infrastructure-engineer/57619220",
-   "description": "As a Systems / Infrastructure Engineer in London, you will shape technology solutions for a Financial Services organisation, helping its systems work reliably and meet business needs. You will work across the Technology department to define clear system designs and guide their delivery. (MUST BE FLUENT IN MANDARIN) Client Details The organisation operates in Financial Services in London. Description Experience with Active Directory infrastructur...",
    "firstSeen": "2026-12-08T10:55:09+00:00"
   },
   {
@@ -7486,20 +7544,6 @@
    "firstSeen": "2026-12-07T08:04:06+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57630869",
-   "title": "Junior Data Engineer",
-   "company": "Robert Half",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "01/12/2026",
-   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
-   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
-   "firstSeen": "2026-12-06T22:46:56+00:00"
-  },
-  {
    "source": "We Work Remotely",
    "id": "weworkremotely-sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Senior Security Engineer, Network & Zero Trust",
@@ -7573,6 +7617,20 @@
    "description": "Are you a software engineer with deep infrastructure expertise and a systems-level mindset eager to shape the future of AI? Large-scale language models are increasingly responsible for reasoning about real-world systems, cloud architectures, and performance-critical infrastructure. With high-quality expert training data, tomorrow’s AI can better design, evaluate, and operate complex software systems at scale. That training data begins with you. We’re looking for SWE Infrastructure Specialists fluent in JavaScript, TypeScript, and Python who specialize in systems thinking, software and infrastructure architecture, performance optimization, and quality engineering. You’ll challenge advanced la",
    "country": "",
    "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-06T22:46:56+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57630869",
+   "title": "Junior Data Engineer",
+   "company": "Robert Half",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "01/12/2026",
+   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
+   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
    "firstSeen": "2026-12-06T22:46:56+00:00"
   },
   {

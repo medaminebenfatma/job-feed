@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T23:00:00+00:00",
+ "generatedAt": "2026-12-20T04:56:55+00:00",
  "apifyAt": "2026-12-19T14:08:10+00:00",
  "counts": {
   "Reed": 145,
   "Collective": 217,
   "Jobicy": 67,
-  "We Work Remotely": 207,
+  "We Work Remotely": 205,
   "Himalayas": 50,
   "Indeed": 21,
   "Freelance-Informatique": 15,
@@ -1810,20 +1810,6 @@
    "firstSeen": "2026-12-16T23:02:48+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57619824",
-   "title": "AWS Data Engineer",
-   "company": "Harnham - Data & Analytics Recruitment",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": true,
-   "published": "27/11/2026",
-   "url": "https://www.reed.co.uk/jobs/aws-data-engineer/57619824",
-   "description": "Senior Data Engineer 500 - 600 per day Remote | Outside IR35 This is an opportunity to join a specialist technology consultancy delivering impactful digital transformation projects across the UK public sector. You'll play a key role in building modern, scalable data platforms that support better decision-making, improved public services, and data-driven outcomes for government organisations. The Company They are a technology solutions provider f...",
-   "firstSeen": "2026-12-16T15:22:29+00:00"
-  },
-  {
    "source": "Jobicy",
    "id": "jobicy-169462",
    "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
@@ -1927,6 +1913,20 @@
    "description": "This contract Data Engineer role supports a business-critical revenue data product used daily by leaders across the organization. The engineer builds and runs the data pipelines behind revenue reporting and month-end close, keeps data infrastructure healthy and supportable, and helps ensure the numbers leadership relies on are complete and correct. The team uses AI in its daily engineering work. Enterprise experience strongly preferred. Key Responsibilities Keep the team's data infrastructure and pipelines healthy and supportable. Build and run the data pipelines that power revenue reporting and month-end close, and build high-quality data products, including product development as assigned.",
    "country": "",
    "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-16T15:22:29+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57619824",
+   "title": "AWS Data Engineer",
+   "company": "Harnham - Data & Analytics Recruitment",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": true,
+   "published": "27/11/2026",
+   "url": "https://www.reed.co.uk/jobs/aws-data-engineer/57619824",
+   "description": "Senior Data Engineer 500 - 600 per day Remote | Outside IR35 This is an opportunity to join a specialist technology consultancy delivering impactful digital transformation projects across the UK public sector. You'll play a key role in building modern, scalable data platforms that support better decision-making, improved public services, and data-driven outcomes for government organisations. The Company They are a technology solutions provider f...",
    "firstSeen": "2026-12-16T15:22:29+00:00"
   },
   {
@@ -7924,36 +7924,6 @@
   },
   {
    "source": "We Work Remotely",
-   "id": "weworkremotely-ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Staff Software Engineer, Machine Learning",
-   "company": "Ping Identity",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Sat, 05 Dec 2026 18:34:51 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.&nbsp; ",
-   "country": "",
-   "firstSeen": "2026-12-06T01:40:48+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-keeper-security-senior-demo-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Demo Platform Engineer",
-   "company": "Keeper Security",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Sat, 05 Dec 2026 18:31:54 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Demo Platform Engineer to build and scale the platform that powers customer demonstrations, evaluations, and internal enablement. This is a 100% remote position, with the opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and bring your DevOps and AI expertise to mission-critical work. About Keeper Keeper Security is one of the fa",
-   "country": "",
-   "firstSeen": "2026-12-06T01:40:48+00:00"
-  },
-  {
-   "source": "We Work Remotely",
    "id": "weworkremotely-vetsez-director-of-ai-automation-remote-opportunitiy?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Director of AI Automation (Remote Opportunitiy)",
    "company": "VetsEZ",
@@ -11052,20 +11022,6 @@
   },
   {
    "source": "Reed",
-   "id": "reed-57562460",
-   "title": "Software Engineer",
-   "company": "Advanced Resource Managers Limited",
-   "location": "Newcastle Upon Tyne",
-   "contract": "Contract",
-   "salary": "60.0–70.0 GBP",
-   "remoteHint": false,
-   "published": "12/11/2026",
-   "url": "https://www.reed.co.uk/jobs/software-engineer/57562460",
-   "description": "Software Engineer 12 month contract Can be based in Newcastle or Guildford Offering up to 70ph Inside IR35 Do you have experience with Java? Do you have experience with Kubernetes or Red Hat OpenShift? Do you want to work with an industry-leading company? If your answer to these is yes, then this could be the role for you! As the Software Engineer, you will be working alongside a market-leading Defence and Aerospace company who are constantly gr...",
-   "firstSeen": "2026-11-12T16:48:04+00:00"
-  },
-  {
-   "source": "Reed",
    "id": "reed-57561513",
    "title": "Google Cloud Platform (GCP) Architect role",
    "company": "Diana Duggan UK Limited",
@@ -11076,6 +11032,20 @@
    "published": "12/11/2026",
    "url": "https://www.reed.co.uk/jobs/google-cloud-platform-gcp-architect-role/57561513",
    "description": "We are supporting our client, one of the Big Four, with an experienced Google Cloud Platform (GCP) Architect role, to join a cloud programme for a Tier 1 bank, based in Glasgow. Role: Google Cloud Platform (GCP) Architect role Day rate: 400 per day (inside IR35) Pay framework: Umbrella Company Location: London - 4 days a week in office, 1 day working from home. Duration: 6 months initially (with potential extension) Contract Start Date: Immediat...",
+   "firstSeen": "2026-11-12T16:48:04+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57562460",
+   "title": "Software Engineer",
+   "company": "Advanced Resource Managers Limited",
+   "location": "Newcastle Upon Tyne",
+   "contract": "Contract",
+   "salary": "60.0–70.0 GBP",
+   "remoteHint": false,
+   "published": "12/11/2026",
+   "url": "https://www.reed.co.uk/jobs/software-engineer/57562460",
+   "description": "Software Engineer 12 month contract Can be based in Newcastle or Guildford Offering up to 70ph Inside IR35 Do you have experience with Java? Do you have experience with Kubernetes or Red Hat OpenShift? Do you want to work with an industry-leading company? If your answer to these is yes, then this could be the role for you! As the Software Engineer, you will be working alongside a market-leading Defence and Aerospace company who are constantly gr...",
    "firstSeen": "2026-11-12T16:48:04+00:00"
   },
   {

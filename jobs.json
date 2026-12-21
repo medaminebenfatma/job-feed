@@ -1,23 +1,20 @@
 {
- "generatedAt": "2026-12-20T23:32:44+00:00",
+ "generatedAt": "2026-12-21T05:36:44+00:00",
  "apifyAt": "2026-12-20T14:30:55+00:00",
  "counts": {
-  "Jobicy": 65,
+  "Jobicy": 66,
+  "Collective": 220,
+  "Freelance-Informatique": 15,
   "RemoteOK": 12,
-  "Collective": 219,
   "Himalayas": 52,
   "Reed": 144,
   "We Work Remotely": 193,
   "Indeed": 21,
-  "Freelance-Informatique": 12,
   "Working Nomads": 8,
   "Greenhouse": 36
  },
  "errors": [
   "France Travail token: HTTP 400 invalid_client: Client authentication failed",
-  "Freelance-Informatique page: URLError",
-  "Freelance-Informatique page: URLError",
-  "Freelance-Informatique page: URLError",
   "ITJobsWatch page: HTTP 404",
   "Morson: no job data read from morson.com/jobs/it-and-digital/contract/england/devops-engin (needs a custom parser or is blocked)",
   "Jefferson Frank page: HTTP 403",
@@ -36,6 +33,82 @@
   "ATS boards not found (remove from ATS_BOARDS): lever/kraken"
  ],
  "jobs": [
+  {
+   "source": "Jobicy",
+   "id": "jobicy-153599",
+   "title": "Infrastructure Engineer",
+   "company": "Bayesian Health",
+   "location": "USA",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-21T01:07:13+00:00",
+   "url": "https://jobicy.com/jobs/153599-infrastructure-engineer-3",
+   "description": "In Brief We’re a rapidly growing startup on a mission to make healthcare proactive by empowering physicians, nurses, and care team members with real-time data to save lives. You will build and maintain the infrastructure for the Bayesian platform and develop CI/CD to enable other team members such as software engineers, data scientists, etc. to&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-21T05:36:44+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmxwip8xuhmi001gf9dyq5ols",
+   "title": "Besoin de DevOps senior (+10 ans)",
+   "company": "Smartit",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FREELANCE",
+   "salary": "600",
+   "remoteHint": false,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-21T00:09:15.913Z",
+   "url": "https://www.collective.work/job/besoin-de-devops-senior-10-ans-awdw",
+   "description": "Nous recherchons un(e) devops senior pour une mission longue à Paris. Outils &amp; technologies clés : Ansible, Terraform, Docker, k8s, Gitlab Cl, ArgoCD, Openstack, Openshift, DSS, Tableau, n8n, Hop, Airflow, superset.",
+   "country": "",
+   "firstSeen": "2026-12-21T05:36:44+00:00"
+  },
+  {
+   "source": "Freelance-Informatique",
+   "id": "freelance-informatique-mission-crm-microsoft-dynamics-365-sur-montparnasse-261204C001",
+   "title": "Développeur CRM Microsoft Dynamics 365",
+   "company": "Freelance-Informatique",
+   "location": "Montparnasse, Ile-de-France",
+   "contract": "CONTRACTOR",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-04",
+   "url": "https://www.freelance-informatique.fr/mission-crm-microsoft-dynamics-365-sur-montparnasse-261204C001",
+   "description": "Nous recherchons un Développeur CRM Microsoft Dynamics 365 / Azure confirmé pour intervenir chez l'un de nos clients basé à Paris Montparnasse , dans le cadre d'un projet d'évolution et de maintenance de solutions CRM. Vous intégrerez une équipe en charge du CRM Microsoft Dynamics 365 et de ses composants associés, notamment Azure et Power Pages, avec pour objectif de garantir l'évolution, la fiabilité et le maintien en conditions opérationnelles des solutions applicatives. Vous interviendrez sur l'ensemble du cycle de développement, depuis l'analyse des besoins métiers et la conception technique jusqu'à la réalisation des développements, aux tests et aux mises en production, en collaboratio",
+   "country": "FR",
+   "firstSeen": "2026-12-21T05:36:44+00:00"
+  },
+  {
+   "source": "Freelance-Informatique",
+   "id": "freelance-informatique-mission-developpeur-data-azure-261203I002",
+   "title": "Developpeur DATA Azure",
+   "company": "Freelance-Informatique",
+   "location": "Angouleme, Nouvelle-Aquitaine",
+   "contract": "CONTRACTOR",
+   "salary": "",
+   "remoteHint": false,
+   "published": "2026-12-03",
+   "url": "https://www.freelance-informatique.fr/mission-developpeur-data-azure-261203I002",
+   "description": "Nous recherchons un(e) Développeur(se) Data Azure à Angoulême, à partir du 14 décembre 2026. Contexte Dans le cadre d'un projet stratégique de transformation, notre client, un acteur du secteur de l'assurance, recherche un renfort pour réaliser des développements data. La mission porte sur la mise en œuvre de traitements de données (ETL) sur la plateforme data Azure (Data Lake, Azure Data Factory, Python). Vos missions Développer les ETL de transformation des données du projet. Mettre en œuvre des vues SQL et des solutions de restitution des données opérationnelles. Participer à la rédaction de la documentation technique : spécifications techniques, documents d'architecture, etc. Profil rech",
+   "country": "FR",
+   "firstSeen": "2026-12-21T05:36:44+00:00"
+  },
+  {
+   "source": "Freelance-Informatique",
+   "id": "freelance-informatique-mission-developpeur-python-et-datastage-261203F001",
+   "title": "Développeur Python et Datastage",
+   "company": "Freelance-Informatique",
+   "location": "PARIS, Ile-de-France",
+   "contract": "CONTRACTOR",
+   "salary": "",
+   "remoteHint": false,
+   "published": "2026-12-03",
+   "url": "https://www.freelance-informatique.fr/mission-developpeur-python-et-datastage-261203F001",
+   "description": "Contexte de la mission Besoin d'un développeur Python/Datastage /BO pour effectuer les développements sur les technos ETL du SI Comptabilité, redévelopper dans les nouveaux usages les programmes datastage existants , notamment en Python/ travailler sur le passage en cloud AWS. Développer, maintenir et effectuer le support sur les traitements comptables en Datastage et BO. Participer aux migrations techniques / développements en Python les traitements ETL dans le cadre de la rationalisation du SI Comptable Objectifs et livrables Comptabilité bancaire Rapprochements comptabilité-Gestion Génération de CRES et écritures comptables Expérience de projets gérés avec une méthode agile Compétences de",
+   "country": "FR",
+   "firstSeen": "2026-12-21T05:36:44+00:00"
+  },
   {
    "source": "Jobicy",
    "id": "jobicy-146254",
@@ -115,22 +188,6 @@
   },
   {
    "source": "Collective",
-   "id": "collective-cmxvikz7rcfaf01ctb65wbhct",
-   "title": "Ingénieur Sécurité IA / DevSecOps – LLM & Agents",
-   "company": "Yunik",
-   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
-   "contract": "FREELANCE",
-   "salary": "",
-   "remoteHint": true,
-   "workPreferences": "[\"HYBRID\"]",
-   "published": "2026-12-20T07:18:10.511Z",
-   "url": "https://www.collective.work/job/ingenieur-securite-ia-devsecops-llm-and-agents-wsux",
-   "description": "Contexte Un grand groupe français a structuré une AI Factory pour réaliser son programme IA. Elle porte une trentaine de projets et leur run, et son activité augmente en 2027. Les équipes sont organisées en squads par famille de produits : assistants et agents, IA au service de l'expérience client, automatisation des processus métier, management des connaissances et plateforme IA. Chaque solution qui passe en production doit respecter des exigences de sécurité, passer des revues et des tests, et apporter des preuves. Pour suivre ce volume, l'équipe Sécurité IA recherche un ingénieur qui travaillera directement avec les squads, en coordination technique avec le référent sécurité IA. Le poste ",
-   "country": "",
-   "firstSeen": "2026-12-20T14:30:55+00:00"
-  },
-  {
-   "source": "Collective",
    "id": "collective-cmxvilbqcceis01f0940760j8",
    "title": "Architecte Data GCP",
    "company": "Actual Group",
@@ -142,6 +199,22 @@
    "published": "2026-12-20T07:18:26.732Z",
    "url": "https://www.collective.work/job/architecte-data-gcp-xn1j",
    "description": "Contexte Dans le cadre d&#39;un programme stratégique de modernisation data au sein d&#39;un acteur majeur du secteur Défense &amp; Sécurité , vous intervenez en tant qu&#39;Architecte Data GCP pour concevoir et structurer une plateforme de données sécurisée, résiliente et évolutive. Missions Concevoir l&#39;architecture globale de la plateforme de données (couches d&#39;ingestion, de stockage, de transformation et d&#39;exposition). Définir les standards techniques, les bonnes pratiques d&#39;architecture et les choix technologiques sur l&#39;écosystème Google Cloud. Garantir la cohérence, la scalabilité et la performance des flux de données. Accompagner les équipes techniques dans l&#39;im",
+   "country": "",
+   "firstSeen": "2026-12-20T14:30:55+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmxvikz7rcfaf01ctb65wbhct",
+   "title": "Ingénieur Sécurité IA / DevSecOps – LLM & Agents",
+   "company": "Yunik",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FREELANCE",
+   "salary": "",
+   "remoteHint": true,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-20T07:18:10.511Z",
+   "url": "https://www.collective.work/job/ingenieur-securite-ia-devsecops-llm-and-agents-wsux",
+   "description": "Contexte Un grand groupe français a structuré une AI Factory pour réaliser son programme IA. Elle porte une trentaine de projets et leur run, et son activité augmente en 2027. Les équipes sont organisées en squads par famille de produits : assistants et agents, IA au service de l'expérience client, automatisation des processus métier, management des connaissances et plateforme IA. Chaque solution qui passe en production doit respecter des exigences de sécurité, passer des revues et des tests, et apporter des preuves. Pour suivre ce volume, l'équipe Sécurité IA recherche un ingénieur qui travaillera directement avec les squads, en coordination technique avec le référent sécurité IA. Le poste ",
    "country": "",
    "firstSeen": "2026-12-20T14:30:55+00:00"
   },
@@ -1111,22 +1184,6 @@
    "firstSeen": "2026-12-18T05:18:39+00:00"
   },
   {
-   "source": "Himalayas",
-   "id": "himalayas-https-himalayas-app-companies-micro1-jobs-aircraft-and-naval-platform-sme",
-   "title": "Aircraft and Naval Platform SME",
-   "company": "micro1",
-   "location": "Worldwide · tz -11, -10, -9.5, -9, -8, -7, -6, -5, -4, -3.5, -3, -2, -1, 0, 1, 2, 3, 3.5, 4, 4.5, 5, 5.5, 5.75, 6, 6.5, 7, 8, 8.75, 9, 9.5, 10, 10.5, 11, 12, 12.75, 13, 14",
-   "contract": "Contractor",
-   "salary": "80–250 USD",
-   "remoteHint": true,
-   "published": "2026-12-17T18:44:09+00:00",
-   "url": "https://himalayas.app/companies/micro1/jobs/aircraft-and-naval-platform-sme?utm_source=api",
-   "description": "Role Title: Aircraft and Naval Platform SME Role Type: Contractor Location: Remote micro1 is engaging Aircraft and Naval Platform SMEs to contribute their deep technical expertise in support of a high-impact customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. Scope of Work Provide authoritative technical input on aircraft, drones, avionics, and submarine systems based on hands-on experience with building, testing, maintaining, and operating complex platforms. Review, ",
-   "country": "",
-   "via": "Himalayas (himalayas.app)",
-   "firstSeen": "2026-12-17T20:33:42+00:00"
-  },
-  {
    "source": "Freelance-Informatique",
    "id": "freelance-informatique-mission-developpeur-mulesoft-261216B007",
    "title": "Développeur Mulesoft",
@@ -1199,6 +1256,22 @@
    "url": "https://www.freelance-informatique.fr/mission-developpeur-python-gen-ai-la-defense-261125N002",
    "description": "Nous recherchons un Développeur Python Gen AI&amp;nbsp pour intégrer une équipe Solution Factory, en charge de concevoir et de déployer des solutions d’intelligence artificielle innovantes au service de la transformation digitale de notre client. Vous contribuerez activement au développement de la plateforme AI Services. Vos missions principales : Concevoir et développer de nouveaux cas métiers au sein de la plateforme existante. Concevoir, développer et déployer des agents IA autonomes et pipelines intelligents sur Azure. Développer et maintenir des serveurs MCP pour la communication entre agents et outils internes. Créer et orchestrer des pipelines IA complets : ingestion, traitement, stoc",
    "country": "FR",
+   "firstSeen": "2026-12-17T20:33:42+00:00"
+  },
+  {
+   "source": "Himalayas",
+   "id": "himalayas-https-himalayas-app-companies-micro1-jobs-aircraft-and-naval-platform-sme",
+   "title": "Aircraft and Naval Platform SME",
+   "company": "micro1",
+   "location": "Worldwide · tz -11, -10, -9.5, -9, -8, -7, -6, -5, -4, -3.5, -3, -2, -1, 0, 1, 2, 3, 3.5, 4, 4.5, 5, 5.5, 5.75, 6, 6.5, 7, 8, 8.75, 9, 9.5, 10, 10.5, 11, 12, 12.75, 13, 14",
+   "contract": "Contractor",
+   "salary": "80–250 USD",
+   "remoteHint": true,
+   "published": "2026-12-17T18:44:09+00:00",
+   "url": "https://himalayas.app/companies/micro1/jobs/aircraft-and-naval-platform-sme?utm_source=api",
+   "description": "Role Title: Aircraft and Naval Platform SME Role Type: Contractor Location: Remote micro1 is engaging Aircraft and Naval Platform SMEs to contribute their deep technical expertise in support of a high-impact customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. Scope of Work Provide authoritative technical input on aircraft, drones, avionics, and submarine systems based on hands-on experience with building, testing, maintaining, and operating complex platforms. Review, ",
+   "country": "",
+   "via": "Himalayas (himalayas.app)",
    "firstSeen": "2026-12-17T20:33:42+00:00"
   },
   {
@@ -1419,6 +1492,20 @@
    "firstSeen": "2026-12-17T15:04:02+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57625229",
+   "title": "Senior Hosting Engineer",
+   "company": "Sanderson ",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "550.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "30/11/2026",
+   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57625229",
+   "description": "Senior Hosting Engineer Location: London (2 days per week onsite) Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a ha...",
+   "firstSeen": "2026-12-17T15:04:02+00:00"
+  },
+  {
    "source": "Jobicy",
    "id": "jobicy-169601",
    "title": "Principal DevOps Engineer",
@@ -1461,20 +1548,6 @@
    "url": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: London Job Summary&nbsp; The Red Hat Sales team is looking for a Strategic Account Executive to join us in the UK. Based in the South East, in this role you will be responsible for retaining and growing sales within the UK Public Sector vertical focused on sell-to Defence Primes. In this role you will be responsible for helping our customers and partners make business and IT transformations using Red Hat services and solutions. As a Strategic Account Executive, you will gain an understanding of our customers’ processes, needs, and challenges while promoting the value of Red Hat’s solutions and how they can deliver value to the customer.&nbsp; What you will do: Be responsible fo",
    "country": "",
-   "firstSeen": "2026-12-17T15:04:02+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57625229",
-   "title": "Senior Hosting Engineer",
-   "company": "Sanderson ",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "550.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "30/11/2026",
-   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57625229",
-   "description": "Senior Hosting Engineer Location: London (2 days per week onsite) Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a ha...",
    "firstSeen": "2026-12-17T15:04:02+00:00"
   },
   {
@@ -2014,22 +2087,6 @@
    "firstSeen": "2026-12-16T15:22:29+00:00"
   },
   {
-   "source": "Himalayas",
-   "id": "himalayas-company-jobs-144704-mid-senior-data-engineer-snowflake-aws-and-python-emea-hours",
-   "title": "#144704 - Mid-Senior Data Engineer - Snowflake, AWS and Python (EMEA Hours)",
-   "company": "Lifted (an Upwork Company)",
-   "location": "148 countries incl. France · tz -10, -4, -3, -2, -1, 0, 1, 2, 3, 3.5, 4, 4.5, 5, 6, 7, 8, 10, 12, 14",
-   "contract": "Contractor",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-16T08:18:59+00:00",
-   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/144704-mid-senior-data-engineer-snowflake-aws-and-python-emea-hours?utm_source=api",
-   "description": "This contract Data Engineer role supports a business-critical revenue data product used daily by leaders across the organization. The engineer builds and runs the data pipelines behind revenue reporting and month-end close, keeps data infrastructure healthy and supportable, and helps ensure the numbers leadership relies on are complete and correct. The team uses AI in its daily engineering work. Enterprise experience strongly preferred. Key Responsibilities Keep the team's data infrastructure and pipelines healthy and supportable. Build and run the data pipelines that power revenue reporting and month-end close, and build high-quality data products, including product development as assigned.",
-   "country": "",
-   "via": "Himalayas (himalayas.app)",
-   "firstSeen": "2026-12-16T15:22:29+00:00"
-  },
-  {
    "source": "Freelance-Informatique",
    "id": "freelance-informatique-mission-senior-agile-coach-x2013-ai-native-software-delivery-261216C002",
    "title": "Senior Agile Coach &#x2013; AI-Native Software Delivery",
@@ -2057,6 +2114,22 @@
    "url": "https://www.freelance-informatique.fr/mission-architecte-cloud-devops-a-paris-261216G001",
    "description": "Nous recherchons un Architecte Cloud DevOps pour une mission de 3 mois renouvelables à Paris. Contexte : Dans le cadre de la transformation Cloud de la DSIN, le client développe une plateforme de services destinée à accélérer et fiabiliser les parcours des équipes de développement, d’infrastructure et d’exploitation. Le poste vise à structurer une architecture cohérente, réutilisable et industrialisable, de la vision d’ensemble jusqu’aux solutions concrètement déployées par les équipes. Détails : 1. Définir le cadre d’architecture des services managés • Formaliser les principes, standards, patterns et règles d’architecture applicables aux services managés (provisionnement, exploitation, sécu",
    "country": "FR",
+   "firstSeen": "2026-12-16T15:22:29+00:00"
+  },
+  {
+   "source": "Himalayas",
+   "id": "himalayas-company-jobs-144704-mid-senior-data-engineer-snowflake-aws-and-python-emea-hours",
+   "title": "#144704 - Mid-Senior Data Engineer - Snowflake, AWS and Python (EMEA Hours)",
+   "company": "Lifted (an Upwork Company)",
+   "location": "148 countries incl. France · tz -10, -4, -3, -2, -1, 0, 1, 2, 3, 3.5, 4, 4.5, 5, 6, 7, 8, 10, 12, 14",
+   "contract": "Contractor",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-16T08:18:59+00:00",
+   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/144704-mid-senior-data-engineer-snowflake-aws-and-python-emea-hours?utm_source=api",
+   "description": "This contract Data Engineer role supports a business-critical revenue data product used daily by leaders across the organization. The engineer builds and runs the data pipelines behind revenue reporting and month-end close, keeps data infrastructure healthy and supportable, and helps ensure the numbers leadership relies on are complete and correct. The team uses AI in its daily engineering work. Enterprise experience strongly preferred. Key Responsibilities Keep the team's data infrastructure and pipelines healthy and supportable. Build and run the data pipelines that power revenue reporting and month-end close, and build high-quality data products, including product development as assigned.",
+   "country": "",
+   "via": "Himalayas (himalayas.app)",
    "firstSeen": "2026-12-16T15:22:29+00:00"
   },
   {
@@ -3005,21 +3078,6 @@
    "firstSeen": "2026-12-15T05:02:50+00:00"
   },
   {
-   "source": "Jobicy",
-   "id": "jobicy-153062",
-   "title": "Staff Platform Engineer - UK",
-   "company": "Ashby",
-   "location": "UK",
-   "contract": "Full-Time",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-14T03:19:58+00:00",
-   "url": "https://jobicy.com/jobs/153062-staff-platform-engineer-uk",
-   "description": "We’re looking for a curious, rigorous, problem-hungry platform software engineer (who codes!) to carry the ball as we bring Ashby to the big leagues. Ashby builds software that lets talent teams build an efficient, delightful, respectful hiring process. Similarly, you’re an engineer who wants to build a “paved road” that excellent engineering teams can safely&hellip;",
-   "country": "",
-   "firstSeen": "2026-12-14T06:25:53+00:00"
-  },
-  {
    "source": "We Work Remotely",
    "id": "weworkremotely-datadog-enterprise-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Enterprise Sales Engineer",
@@ -3063,6 +3121,21 @@
    "description": "💸 Up to 30k EUR per year (or local currency equivalent) full time contractor contract 🌎 Fully remote working from anywhere in Europe! ✨ Exciting products, millions of users, sold to global brands 💻 Working with the latest hardware, tech stack and tools 🏋️‍♀️ Access to benefits (country dependent 🌎 ) SUMMARY Storyteller is a platform that allows brands to integrate Stories functionality into their apps and websites. The platform is in use by multiple global brands serving millions of users. Check us out on our website or on ProductHunt! We are looking for an amazing Junior QA Engineer to extend our capabilities in delivering rich and engaging user experiences. ABOUT US Storyteller is a new B2",
    "country": "",
    "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-14T06:25:53+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-153062",
+   "title": "Staff Platform Engineer - UK",
+   "company": "Ashby",
+   "location": "UK",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-14T03:19:58+00:00",
+   "url": "https://jobicy.com/jobs/153062-staff-platform-engineer-uk",
+   "description": "We’re looking for a curious, rigorous, problem-hungry platform software engineer (who codes!) to carry the ball as we bring Ashby to the big leagues. Ashby builds software that lets talent teams build an efficient, delightful, respectful hiring process. Similarly, you’re an engineer who wants to build a “paved road” that excellent engineering teams can safely&hellip;",
+   "country": "",
    "firstSeen": "2026-12-14T06:25:53+00:00"
   },
   {
@@ -5951,6 +6024,21 @@
    "firstSeen": "2026-12-08T23:31:42+00:00"
   },
   {
+   "source": "Freelance-Informatique",
+   "id": "freelance-informatique-mission-devops-full-stack-python-kubernetes-261208F001",
+   "title": "DevOps Full-Stack Python / Kubernetes",
+   "company": "Freelance-Informatique",
+   "location": "MAISONS-ALFORT, Ile-de-France",
+   "contract": "CONTRACTOR",
+   "salary": "",
+   "remoteHint": false,
+   "published": "2026-12-08",
+   "url": "https://www.freelance-informatique.fr/mission-devops-full-stack-python-kubernetes-261208F001",
+   "description": "Contexte de la mission Le consultant contribuera à : développer et faire évoluer des services backend en Python ; développer ou maintenir des interfaces frontend ; industrialiser les chaînes CI/CD ; déployer et maintenir les applications sur Kubernetes ; accompagner les équipes produits et techniques ; contribuer au support de production et à la résolution des incidents ; proposer des améliorations techniques et des actions d’industrialisation. Responsabilités principales Développement full-stack Développer et maintenir des API REST en Python, idéalement avec FastAPI ; concevoir des services backend robustes, testables et documentés ; développer ou maintenir des interfaces en Vue.js ou Angul",
+   "country": "FR",
+   "firstSeen": "2026-12-08T23:31:42+00:00"
+  },
+  {
    "source": "Himalayas",
    "id": "himalayas-imalayas-app-companies-mercor-jobs-devops-engineer-ai-model-evaluator-4622725507",
    "title": "DevOps Engineer - AI Model Evaluator",
@@ -5995,21 +6083,6 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
    "description": "",
    "country": "",
-   "firstSeen": "2026-12-08T23:31:42+00:00"
-  },
-  {
-   "source": "Freelance-Informatique",
-   "id": "freelance-informatique-mission-devops-full-stack-python-kubernetes-261208F001",
-   "title": "DevOps Full-Stack Python / Kubernetes",
-   "company": "Freelance-Informatique",
-   "location": "MAISONS-ALFORT, Ile-de-France",
-   "contract": "CONTRACTOR",
-   "salary": "",
-   "remoteHint": false,
-   "published": "2026-12-08",
-   "url": "https://www.freelance-informatique.fr/mission-devops-full-stack-python-kubernetes-261208F001",
-   "description": "Contexte de la mission Le consultant contribuera à : développer et faire évoluer des services backend en Python ; développer ou maintenir des interfaces frontend ; industrialiser les chaînes CI/CD ; déployer et maintenir les applications sur Kubernetes ; accompagner les équipes produits et techniques ; contribuer au support de production et à la résolution des incidents ; proposer des améliorations techniques et des actions d’industrialisation. Responsabilités principales Développement full-stack Développer et maintenir des API REST en Python, idéalement avec FastAPI ; concevoir des services backend robustes, testables et documentés ; développer ou maintenir des interfaces en Vue.js ou Angul",
-   "country": "FR",
    "firstSeen": "2026-12-08T23:31:42+00:00"
   },
   {

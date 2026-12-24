@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-23T18:58:25+00:00",
+ "generatedAt": "2026-12-24T00:19:27+00:00",
  "windowDays": 3,
  "counts": {
+  "RemoteOK": 9,
+  "We Work Remotely": 185,
+  "Collective": 236,
   "Reed": 139,
   "Jobicy": 57,
-  "We Work Remotely": 184,
-  "Collective": 235,
   "Freelance-Informatique": 17,
   "Indeed": 19,
-  "RemoteOK": 8,
-  "Himalayas": 52,
+  "Himalayas": 51,
   "Working Nomads": 9,
   "Greenhouse": 35
  },
@@ -30,10 +30,55 @@
   "Justjoin.it: no job data read from justjoin.it/job-offers/remote/devops (needs a custom parser or is blocked)",
   "Arc: no job data read from arc.dev/remote-jobs?q=devops (needs a custom parser or is blocked)",
   "Xebia Poland: HTTPError",
-  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel",
-  "Apify JobServe United Kingdom DevOps: HTTP 401 User was not found or authentication token is not valid"
+  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
  ],
  "jobs": [
+  {
+   "source": "RemoteOK",
+   "id": "remoteok-1139429",
+   "title": "GCP Cloud Administrator",
+   "company": "Rackspace",
+   "location": "Asia",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-22T20:40:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
+   "description": "Job Description â GCP Cloud Administrator Role Overview: Responsible for managing, maintaining, troubleshooting and supporting Google Cloud Platform (GCP) infrastructure, ensuring availability, security, performance, and cost optimization. Key Responsibilities: Manage and maintain GCP infrastructure, including Compute Engine, Cloud Storage, VPC, IAM, and Cloud SQL. Manage IAM roles, permissions,",
+   "country": "",
+   "firstSeen": "2026-12-24T00:19:27+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "id": "weworkremotely-nvidia-senior-solutions-architect-deployment-readiness-engineering-dsx-os?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Senior Solutions Architect, Deployment Readiness Engineering - DSX OS",
+   "company": "NVIDIA",
+   "location": "USA Only",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "Wed, 23 Dec 2026 21:00:21 +0000",
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-solutions-architect-deployment-readiness-engineering-dsx-os?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "description": "Headquarters: US, CA, Santa Clara Join NVIDIA as a Senior Solutions Architect on the NVIS Deployment Readiness Engineering (DRE) team and contribute to shaping how the world's leading AI infrastructure is deployed at scale. In this role, you will partner with Product and Engineering teams to prepare NVIDIA Professional Services (NVIS) to successfully deploy and support DSX OS across customer AI Fa",
+   "country": "",
+   "firstSeen": "2026-12-24T00:19:27+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy0lmhry0mrz01c494639ugq",
+   "title": "SAP Tech Lead BTP Integration & Data Conversion -Habilitable",
+   "company": "Anderson RH",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FREELANCE",
+   "salary": "",
+   "remoteHint": true,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-23T20:42:12.422Z",
+   "url": "https://www.collective.work/job/sap-tech-lead-btp-integration-and-data-conversion-habilitable-2u86",
+   "description": "Contexte Dans le cadre du programme de transformation SAP, nous recherchons un expert technique senior pour piloter les projets : d’intégration SAP et non-SAP ; de développement sur SAP Business Technology Platform (BTP) ; de conception et d’exposition d’API ; de conversion et migration de données ; d’interfaçage avec Oracle PeopleSoft et les systèmes legacy. Le consultant devra intervenir dans un",
+   "country": "",
+   "firstSeen": "2026-12-24T00:19:27+00:00"
+  },
   {
    "source": "Reed",
    "id": "reed-57709841",
@@ -331,6 +376,21 @@
    "firstSeen": "2026-12-23T18:58:25+00:00"
   },
   {
+   "source": "Freelance-Informatique",
+   "id": "freelance-informatique-mission-ingenieur-systemes-infrastructure-sur-versailles-261223U001",
+   "title": "Ingénieur Systèmes Infrastructure Linux",
+   "company": "Freelance-Informatique",
+   "location": "Versailles, Ile-de-France",
+   "contract": "CONTRACTOR",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-23",
+   "url": "https://www.freelance-informatique.fr/mission-ingenieur-systemes-infrastructure-sur-versailles-261223U001",
+   "description": "Nous recherchons un Ingénieur Systèmes &amp;amp Infrastructure Linux Confirmé (H/F) pour intervenir chez l'un de nos clients, un établissement d'enseignement supérieur et de recherche reconnu, basé à Versailles , dans le cadre de l'ouverture d'un nouveau campus et de la modernisation de ses infrastructures informatiques. Cette opportunité s'inscrit dans le cadre d'une mission freelance en pré-emba",
+   "country": "FR",
+   "firstSeen": "2026-12-23T18:58:25+00:00"
+  },
+  {
    "source": "Collective",
    "id": "collective-cmy05k2yw06z801fihj2lbmkc",
    "title": "Ingénieur Cloud / DevOps (H/F) : Besoin récurrent",
@@ -360,21 +420,6 @@
    "url": "https://www.collective.work/job/ingenieur-systemes-microsoft-hf-besoin-recurrent-xu0i",
    "description": "Vous administrez et faites évoluer les environnements Microsoft de notre client, en assurant leur disponibilité, leur sécurité et leur modernisation. Missions •&nbsp;&nbsp;&nbsp;&nbsp; Administrer et maintenir Active Directory : comptes, groupes, stratégies (GPO), réplication •&nbsp;&nbsp;&nbsp;&nbsp; Exploiter les serveurs Windows et garantir leur disponibilité •&nbsp;&nbsp;&nbsp;&nbsp; Gérer le ",
    "country": "",
-   "firstSeen": "2026-12-23T18:58:25+00:00"
-  },
-  {
-   "source": "Freelance-Informatique",
-   "id": "freelance-informatique-mission-ingenieur-systemes-infrastructure-sur-versailles-261223U001",
-   "title": "Ingénieur Systèmes Infrastructure Linux",
-   "company": "Freelance-Informatique",
-   "location": "Versailles, Ile-de-France",
-   "contract": "CONTRACTOR",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-23",
-   "url": "https://www.freelance-informatique.fr/mission-ingenieur-systemes-infrastructure-sur-versailles-261223U001",
-   "description": "Nous recherchons un Ingénieur Systèmes &amp;amp Infrastructure Linux Confirmé (H/F) pour intervenir chez l'un de nos clients, un établissement d'enseignement supérieur et de recherche reconnu, basé à Versailles , dans le cadre de l'ouverture d'un nouveau campus et de la modernisation de ses infrastructures informatiques. Cette opportunité s'inscrit dans le cadre d'une mission freelance en pré-emba",
-   "country": "FR",
    "firstSeen": "2026-12-23T18:58:25+00:00"
   },
   {
@@ -1446,34 +1491,6 @@
    "firstSeen": "2026-12-22T11:33:38+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57693805",
-   "title": "Architecture Lead",
-   "company": "Hays Specialist Recruitment Limited",
-   "location": "Coventry",
-   "contract": "Contract",
-   "salary": "737.0–737.0 GBP",
-   "remoteHint": false,
-   "published": "17/12/2026",
-   "url": "https://www.reed.co.uk/jobs/architecture-lead/57693805",
-   "description": "Architecture Lead Location: Coventry / Hybrid Day rate: 737 Your new company An opportunity has arisen for an experienced Architecture Lead to oversee a complex technology programme covering cloud infrastructure, data integration, operational applications and analytical models. Your new role You will combine solution architecture expertise with end-to-end technical delivery leadership, overseeing ",
-   "firstSeen": "2026-12-22T02:08:00+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57630869",
-   "title": "Junior Data Engineer",
-   "company": "Robert Half",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "01/12/2026",
-   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
-   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive in",
-   "firstSeen": "2026-12-22T02:08:00+00:00"
-  },
-  {
    "source": "Working Nomads",
    "id": "workingnomads-2115893",
    "title": "Senior Data Engineer",
@@ -1546,6 +1563,34 @@
    "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
    "description": "",
    "country": "",
+   "firstSeen": "2026-12-22T02:08:00+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57693805",
+   "title": "Architecture Lead",
+   "company": "Hays Specialist Recruitment Limited",
+   "location": "Coventry",
+   "contract": "Contract",
+   "salary": "737.0–737.0 GBP",
+   "remoteHint": false,
+   "published": "17/12/2026",
+   "url": "https://www.reed.co.uk/jobs/architecture-lead/57693805",
+   "description": "Architecture Lead Location: Coventry / Hybrid Day rate: 737 Your new company An opportunity has arisen for an experienced Architecture Lead to oversee a complex technology programme covering cloud infrastructure, data integration, operational applications and analytical models. Your new role You will combine solution architecture expertise with end-to-end technical delivery leadership, overseeing ",
+   "firstSeen": "2026-12-22T02:08:00+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57630869",
+   "title": "Junior Data Engineer",
+   "company": "Robert Half",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "01/12/2026",
+   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
+   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive in",
    "firstSeen": "2026-12-22T02:08:00+00:00"
   },
   {

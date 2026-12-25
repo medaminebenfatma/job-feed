@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25T15:42:29+00:00",
- "apifyAt": "2026-12-24T18:43:27+00:00",
+ "generatedAt": "2026-12-25T21:18:35+00:00",
+ "apifyAt": "2026-12-25T21:18:35+00:00",
  "counts": {
-  "Jobicy": 51,
-  "We Work Remotely": 186,
+  "Jobicy": 52,
+  "We Work Remotely": 183,
   "Collective": 219,
   "Himalayas": 55,
   "Reed": 138,
@@ -30,9 +30,25 @@
   "Justjoin.it: no job data read from justjoin.it/job-offers/remote/devops (needs a custom parser or is blocked)",
   "Arc: no job data read from arc.dev/remote-jobs?q=devops (needs a custom parser or is blocked)",
   "Xebia Poland: HTTPError",
-  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
+  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel",
+  "Apify JobServe United Kingdom DevOps: HTTP 401 User was not found or authentication token is not valid"
  ],
  "jobs": [
+  {
+   "source": "Jobicy",
+   "id": "jobicy-171524",
+   "title": "Senior Platform Engineer",
+   "company": "saas.group",
+   "location": "Europe",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-25T13:17:18+00:00",
+   "url": "https://jobicy.com/jobs/171524-senior-platform-engineer-5",
+   "description": "This role is part of our Central Platform Engineering Team at saas.group. What is saas.group? Think of us as the driving catalyst behind your favorite software success stories. saas.group, established in 2017, is on a mission to turbocharge promising B2B SaaS ventures, unlocking their full potential. As a Software-as-a-Service portfolio powerhouse, we specialize in acquiring&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-25T21:18:35+00:00"
+  },
   {
    "source": "Jobicy",
    "id": "jobicy-171460",
@@ -402,22 +418,6 @@
   },
   {
    "source": "Collective",
-   "id": "collective-cmy1tn7ny3p4a01ebfonl57az",
-   "title": "Expert exploitation SharePoint Server - Run, patching et certificats",
-   "company": "Visian",
-   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
-   "contract": "FULL_TIME",
-   "salary": "",
-   "remoteHint": false,
-   "workPreferences": "[\"HYBRID\"]",
-   "published": "2026-12-24T17:14:27.606Z",
-   "url": "https://www.collective.work/job/expert-exploitation-sharepoint-server-run-patching-et-certificats-mett",
-   "description": "Objectifs Apporter l'expertise SharePoint Server on-premise de la ferme (cœur de la prestation). Exécuter et fiabiliser les opérations récurrentes du run. Bénéficier de l'expertise Windows et Azure pour monter en compétence sur le contexte Azure des fermes exploitées. Participer à la continuité de service et au test de reprise annuel, et renforcer la disponibilité pendant les périodes critiques. Rôle Contrôles quotidiens : disponibilité de l'application, alertes Azure Monitor, CPU de production, services Windows / IIS / SharePoint, backends Application Gateway, jobs de sauvegarde et SQL MI. Revues hebdomadaires : incidents récurrents, Health Analyzer, Timer Jobs, crawls de recherche, analyse",
-   "country": "",
-   "firstSeen": "2026-12-24T18:43:27+00:00"
-  },
-  {
-   "source": "Collective",
    "id": "collective-cmy1tn3l53o5n01fogh2n8bdr",
    "title": "Ingénieur SRE applicatif - Build, run et monitoring",
    "company": "Visian",
@@ -429,6 +429,22 @@
    "published": "2026-12-24T17:14:22.324Z",
    "url": "https://www.collective.work/job/ingenieur-sre-applicatif-build-run-et-monitoring-39kh",
    "description": "Contexte : assurer un service de site reliability engineering au sein d'un domaine de la production informatique, pour la gestion d'applications à dominante open, du build au run, dans un contexte agile et agile à l'échelle (participation aux cérémonies côté IT métier). Le parc applicatif combine des applications 100 % mainframe, 100 % open et mixtes open / mainframe. Missions Gestion de l'intégration et de l'exploitation applicative pour les évolutions et les projets ; construction et mise à jour des environnements hors production et production. Réalisation des gestes techniques d'installation et de mise à jour d'applications ; mise à jour des consignes d'exploitation et contribution au pas",
+   "country": "",
+   "firstSeen": "2026-12-24T18:43:27+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy1tn7ny3p4a01ebfonl57az",
+   "title": "Expert exploitation SharePoint Server - Run, patching et certificats",
+   "company": "Visian",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FULL_TIME",
+   "salary": "",
+   "remoteHint": false,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-24T17:14:27.606Z",
+   "url": "https://www.collective.work/job/expert-exploitation-sharepoint-server-run-patching-et-certificats-mett",
+   "description": "Objectifs Apporter l'expertise SharePoint Server on-premise de la ferme (cœur de la prestation). Exécuter et fiabiliser les opérations récurrentes du run. Bénéficier de l'expertise Windows et Azure pour monter en compétence sur le contexte Azure des fermes exploitées. Participer à la continuité de service et au test de reprise annuel, et renforcer la disponibilité pendant les périodes critiques. Rôle Contrôles quotidiens : disponibilité de l'application, alertes Azure Monitor, CPU de production, services Windows / IIS / SharePoint, backends Application Gateway, jobs de sauvegarde et SQL MI. Revues hebdomadaires : incidents récurrents, Health Analyzer, Timer Jobs, crawls de recherche, analyse",
    "country": "",
    "firstSeen": "2026-12-24T18:43:27+00:00"
   },
@@ -2254,20 +2270,6 @@
    "firstSeen": "2026-12-22T11:33:38+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57693805",
-   "title": "Architecture Lead",
-   "company": "Hays Specialist Recruitment Limited",
-   "location": "Coventry",
-   "contract": "Contract",
-   "salary": "737.0–737.0 GBP",
-   "remoteHint": false,
-   "published": "17/12/2026",
-   "url": "https://www.reed.co.uk/jobs/architecture-lead/57693805",
-   "description": "Architecture Lead Location: Coventry / Hybrid Day rate: 737 Your new company An opportunity has arisen for an experienced Architecture Lead to oversee a complex technology programme covering cloud infrastructure, data integration, operational applications and analytical models. Your new role You will combine solution architecture expertise with end-to-end technical delivery leadership, overseeing the programme from requirements gathering and sol...",
-   "firstSeen": "2026-12-22T02:08:00+00:00"
-  },
-  {
    "source": "Working Nomads",
    "id": "workingnomads-2115893",
    "title": "Senior Data Engineer",
@@ -2340,6 +2342,20 @@
    "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
    "description": "",
    "country": "",
+   "firstSeen": "2026-12-22T02:08:00+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57693805",
+   "title": "Architecture Lead",
+   "company": "Hays Specialist Recruitment Limited",
+   "location": "Coventry",
+   "contract": "Contract",
+   "salary": "737.0–737.0 GBP",
+   "remoteHint": false,
+   "published": "17/12/2026",
+   "url": "https://www.reed.co.uk/jobs/architecture-lead/57693805",
+   "description": "Architecture Lead Location: Coventry / Hybrid Day rate: 737 Your new company An opportunity has arisen for an experienced Architecture Lead to oversee a complex technology programme covering cloud infrastructure, data integration, operational applications and analytical models. Your new role You will combine solution architecture expertise with end-to-end technical delivery leadership, overseeing the programme from requirements gathering and sol...",
    "firstSeen": "2026-12-22T02:08:00+00:00"
   },
   {
@@ -3303,20 +3319,6 @@
    "firstSeen": "2026-12-19T23:00:00+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57642577",
-   "title": "Senior Hosting Engineer",
-   "company": "Sanderson ",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "550.0–600.0 GBP",
-   "remoteHint": true,
-   "published": "02/12/2026",
-   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57642577",
-   "description": "Senior Hosting Engineer Location: Remote Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a hands-on engineering positi...",
-   "firstSeen": "2026-12-19T19:49:49+00:00"
-  },
-  {
    "source": "Jobicy",
    "id": "jobicy-169979",
    "title": "Senior Platform Engineer (Azure) | NDA (2-3 months contract)",
@@ -3329,6 +3331,20 @@
    "url": "https://jobicy.com/jobs/169979-senior-platform-engineer-azure-nda-2-3-months-contract",
    "description": "GT was founded in 2019 by a former Apple, Nest, and Google executive. GT’s mission is to connect the world’s best talent with product careers offered by high-growth companies in the UK, USA, Canada, Germany, and the Netherlands. On behalf of our client, GT is looking for a Senior Platform Engineer interested in building cloud&hellip;",
    "country": "",
+   "firstSeen": "2026-12-19T19:49:49+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57642577",
+   "title": "Senior Hosting Engineer",
+   "company": "Sanderson ",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "550.0–600.0 GBP",
+   "remoteHint": true,
+   "published": "02/12/2026",
+   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57642577",
+   "description": "Senior Hosting Engineer Location: Remote Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a hands-on engineering positi...",
    "firstSeen": "2026-12-19T19:49:49+00:00"
   },
   {
@@ -3575,20 +3591,6 @@
    "firstSeen": "2026-12-19T14:08:10+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57587075",
-   "title": "Security Cleared Databricks Engineer (AWS) - Remote",
-   "company": "Tenth Revolution Group",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "500.0–500.0 GBP",
-   "remoteHint": true,
-   "published": "18/11/2026",
-   "url": "https://www.reed.co.uk/jobs/security-cleared-databricks-engineer-aws-remote/57587075",
-   "description": "Security Cleared Databricks Engineer (AWS) - Remote - 500/pd (Outside IR35) Please note - this role requires active security clearance and the unrestricted right to live and work in the UK. We're supporting a market-leading Databricks consultancy and one of the UK's most established Databricks Partners in the search for an experienced Security Cleared Databricks Engineer to join a high-profile client engagement. This is an opportunity to play a ...",
-   "firstSeen": "2026-12-19T05:08:13+00:00"
-  },
-  {
    "source": "Himalayas",
    "id": "himalayas-rk-gmbh-co-kg-jobs-senior-go-kubernetes-platform-engineer-m-f-d-freelance-remote",
    "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
@@ -3602,6 +3604,20 @@
    "description": "For a long-term EU cloud and edge infrastructure project, we are looking for an experienced Go / Kubernetes Platform Engineer to join an international engineering team. The project focuses on developing a distributed, provider-independent cloud platform, incl. multi-cloud orchestration, Kubernetes-native infrastructure automation, networking and federation across heterogeneous cloud and edge environments. We are looking for a hands-on software engineer with strong Kubernetes internals and operator development experience, rather than a traditional DevOps Engineer. Project details Start: January 2027 Initial duration: 6 months, extension option until December 2027 Workload: Full-time Location:",
    "country": "",
    "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-19T05:08:13+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57587075",
+   "title": "Security Cleared Databricks Engineer (AWS) - Remote",
+   "company": "Tenth Revolution Group",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "500.0–500.0 GBP",
+   "remoteHint": true,
+   "published": "18/11/2026",
+   "url": "https://www.reed.co.uk/jobs/security-cleared-databricks-engineer-aws-remote/57587075",
+   "description": "Security Cleared Databricks Engineer (AWS) - Remote - 500/pd (Outside IR35) Please note - this role requires active security clearance and the unrestricted right to live and work in the UK. We're supporting a market-leading Databricks consultancy and one of the UK's most established Databricks Partners in the search for an experienced Security Cleared Databricks Engineer to join a high-profile client engagement. This is an opportunity to play a ...",
    "firstSeen": "2026-12-19T05:08:13+00:00"
   },
   {
@@ -3803,6 +3819,51 @@
    "firstSeen": "2026-12-18T14:59:32+00:00"
   },
   {
+   "source": "Indeed",
+   "id": "indeed-96da5bc8b05122d0",
+   "title": "DevOps Engineer",
+   "company": "Arneo Consulting",
+   "location": "Télétravail",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-17",
+   "url": "https://fr.indeed.com/viewjob?jk=96da5bc8b05122d0",
+   "description": "",
+   "country": "FR",
+   "firstSeen": "2026-12-18T14:59:32+00:00"
+  },
+  {
+   "source": "Indeed",
+   "id": "indeed-a5c9066dd48f1fb1",
+   "title": "Ingénieur DevOps IA - Nice",
+   "company": "Néosoft",
+   "location": "Nice (06)",
+   "contract": "",
+   "salary": "",
+   "remoteHint": false,
+   "published": "2026-12-17",
+   "url": "https://fr.indeed.com/viewjob?jk=a5c9066dd48f1fb1",
+   "description": "",
+   "country": "FR",
+   "firstSeen": "2026-12-18T14:59:32+00:00"
+  },
+  {
+   "source": "Indeed",
+   "id": "indeed-01be18ddb4ecb45f",
+   "title": "Ingénieur DevOps SRE / IA - Nice",
+   "company": "Néosoft",
+   "location": "Nice (06)",
+   "contract": "",
+   "salary": "",
+   "remoteHint": false,
+   "published": "2026-12-17",
+   "url": "https://fr.indeed.com/viewjob?jk=01be18ddb4ecb45f",
+   "description": "",
+   "country": "FR",
+   "firstSeen": "2026-12-18T14:59:32+00:00"
+  },
+  {
    "source": "Jobicy",
    "id": "jobicy-169728",
    "title": "Site Reliability Engineer",
@@ -3860,51 +3921,6 @@
    "url": "https://jobicy.com/jobs/162977-principal-software-engineer-infrastructure",
    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
    "country": "",
-   "firstSeen": "2026-12-18T14:59:32+00:00"
-  },
-  {
-   "source": "Indeed",
-   "id": "indeed-96da5bc8b05122d0",
-   "title": "DevOps Engineer",
-   "company": "Arneo Consulting",
-   "location": "Télétravail",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-17",
-   "url": "https://fr.indeed.com/viewjob?jk=96da5bc8b05122d0",
-   "description": "",
-   "country": "FR",
-   "firstSeen": "2026-12-18T14:59:32+00:00"
-  },
-  {
-   "source": "Indeed",
-   "id": "indeed-a5c9066dd48f1fb1",
-   "title": "Ingénieur DevOps IA - Nice",
-   "company": "Néosoft",
-   "location": "Nice (06)",
-   "contract": "",
-   "salary": "",
-   "remoteHint": false,
-   "published": "2026-12-17",
-   "url": "https://fr.indeed.com/viewjob?jk=a5c9066dd48f1fb1",
-   "description": "",
-   "country": "FR",
-   "firstSeen": "2026-12-18T14:59:32+00:00"
-  },
-  {
-   "source": "Indeed",
-   "id": "indeed-01be18ddb4ecb45f",
-   "title": "Ingénieur DevOps SRE / IA - Nice",
-   "company": "Néosoft",
-   "location": "Nice (06)",
-   "contract": "",
-   "salary": "",
-   "remoteHint": false,
-   "published": "2026-12-17",
-   "url": "https://fr.indeed.com/viewjob?jk=01be18ddb4ecb45f",
-   "description": "",
-   "country": "FR",
    "firstSeen": "2026-12-18T14:59:32+00:00"
   },
   {
@@ -4486,20 +4502,6 @@
    "firstSeen": "2026-12-17T15:04:02+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57625229",
-   "title": "Senior Hosting Engineer",
-   "company": "Sanderson ",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "550.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "30/11/2026",
-   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57625229",
-   "description": "Senior Hosting Engineer Location: London (2 days per week onsite) Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a ha...",
-   "firstSeen": "2026-12-17T15:04:02+00:00"
-  },
-  {
    "source": "We Work Remotely",
    "id": "weworkremotely-red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Strategic Accounts Manager - UK Defence Primes",
@@ -4512,6 +4514,20 @@
    "url": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: London Job Summary&nbsp; The Red Hat Sales team is looking for a Strategic Account Executive to join us in the UK. Based in the South East, in this role you will be responsible for retaining and growing sales within the UK Public Sector vertical focused on sell-to Defence Primes. In this role you will be responsible for helping our customers and partners make business and IT transformations using Red Hat services and solutions. As a Strategic Account Executive, you will gain an understanding of our customers’ processes, needs, and challenges while promoting the value of Red Hat’s solutions and how they can deliver value to the customer.&nbsp; What you will do: Be responsible fo",
    "country": "",
+   "firstSeen": "2026-12-17T15:04:02+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57625229",
+   "title": "Senior Hosting Engineer",
+   "company": "Sanderson ",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "550.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "30/11/2026",
+   "url": "https://www.reed.co.uk/jobs/senior-hosting-engineer/57625229",
+   "description": "Senior Hosting Engineer Location: London (2 days per week onsite) Contract Length: Initial 6 Months Rate: 550 - 600 (OUTSIDE IR35) We're currently supporting a large UK enterprise that is investing heavily in its hybrid cloud and datacentre infrastructure. They are seeking an experienced Senior Hosting Engineer to join their infrastructure team and play a key role in supporting, modernising and automating critical hosting platforms. This is a ha...",
    "firstSeen": "2026-12-17T15:04:02+00:00"
   },
   {
@@ -9291,51 +9307,6 @@
    "published": "Thu, 26 Nov 2026 06:01:42 +0000",
    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-usa-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-metamask-senior-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Systems Administrator",
-   "company": "MetaMask",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Wed, 25 Nov 2026 18:32:00 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/metamask-senior-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: UNITED STATES - Remote, EMEA - Remote, LATAM - Remote, CANADA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own.&nbsp; Join a remote-first, ",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-keeper-security-enterprise-sales-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Enterprise Sales Executive",
-   "company": "Keeper Security",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Wed, 25 Nov 2026 18:31:27 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: Remote, US Description Keeper is hiring a driven Enterprise Sales Executive to join our high producing B2B sales division. This can be a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area! Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play a key role in our continued growth! About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizat",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-keeper-security-director-revops-strategy-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Director, RevOps Strategy & Operations",
-   "company": "Keeper Security",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Wed, 25 Nov 2026 18:31:15 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-director-revops-strategy-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: Remote, US Description Keeper Security is hiring an experienced and strategic Director, RevOps Strategy &amp; Operations to lead revenue operations strategy and drive operational excellence across the organization. This role will optimize revenue processes, systems, forecasting, reporting, and performance management to support scalable growth and cross-functional alignment. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages a",
    "country": "",
    "firstSeen": "2026-12-05T07:42:36+00:00"
   },

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-24T18:43:27+00:00",
+ "generatedAt": "2026-12-25T00:13:48+00:00",
  "windowDays": 3,
  "counts": {
-  "Reed": 140,
-  "Jobicy": 60,
-  "We Work Remotely": 186,
-  "Collective": 240,
   "Himalayas": 52,
-  "Indeed": 20,
+  "Reed": 138,
+  "Jobicy": 56,
+  "We Work Remotely": 186,
+  "Collective": 228,
+  "Indeed": 17,
   "RemoteOK": 9,
   "Freelance-Informatique": 17,
   "Working Nomads": 9,
@@ -30,10 +30,25 @@
   "Justjoin.it: no job data read from justjoin.it/job-offers/remote/devops (needs a custom parser or is blocked)",
   "Arc: no job data read from arc.dev/remote-jobs?q=devops (needs a custom parser or is blocked)",
   "Xebia Poland: HTTPError",
-  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel",
-  "Apify JobServe United Kingdom DevOps: HTTP 401 User was not found or authentication token is not valid"
+  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
  ],
  "jobs": [
+  {
+   "source": "Himalayas",
+   "id": "himalayas-tps-himalayas-app-companies-flosum-jobs-fractional-recruiter-sales-and-marketing",
+   "title": "Fractional Recruiter, Sales and Marketing",
+   "company": "Flosum",
+   "location": "53 countries incl. France · tz -10, -9, -8, -7, -6, -5, -1, 0, 1, 2, 3, 14",
+   "contract": "Contractor",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-24T21:42:05+00:00",
+   "url": "https://himalayas.app/companies/flosum/jobs/fractional-recruiter-sales-and-marketing?utm_source=api",
+   "description": "About Flosum Flosum builds a Salesforce native DevOps and release management platform. Enterprise teams use us to manage deployments, data migration, backup and compliance entirely inside Salesforce, without moving metadata or data outside the platform. We work with large, often highly regulated organisations that hold Salesforce to a serious standard. We are scaling our commercial organisation ac",
+   "country": "",
+   "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-25T00:13:48+00:00"
+  },
   {
    "source": "Reed",
    "id": "reed-57712270",
@@ -217,22 +232,6 @@
   },
   {
    "source": "Collective",
-   "id": "collective-cmy1tn7ny3p4a01ebfonl57az",
-   "title": "Expert exploitation SharePoint Server - Run, patching et certificats",
-   "company": "Visian",
-   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
-   "contract": "FULL_TIME",
-   "salary": "",
-   "remoteHint": false,
-   "workPreferences": "[\"HYBRID\"]",
-   "published": "2026-12-24T17:14:27.606Z",
-   "url": "https://www.collective.work/job/expert-exploitation-sharepoint-server-run-patching-et-certificats-mett",
-   "description": "Objectifs Apporter l'expertise SharePoint Server on-premise de la ferme (cœur de la prestation). Exécuter et fiabiliser les opérations récurrentes du run. Bénéficier de l'expertise Windows et Azure pour monter en compétence sur le contexte Azure des fermes exploitées. Participer à la continuité de service et au test de reprise annuel, et renforcer la disponibilité pendant les périodes critiques. R",
-   "country": "",
-   "firstSeen": "2026-12-24T18:43:27+00:00"
-  },
-  {
-   "source": "Collective",
    "id": "collective-cmy1tn3l53o5n01fogh2n8bdr",
    "title": "Ingénieur SRE applicatif - Build, run et monitoring",
    "company": "Visian",
@@ -244,6 +243,22 @@
    "published": "2026-12-24T17:14:22.324Z",
    "url": "https://www.collective.work/job/ingenieur-sre-applicatif-build-run-et-monitoring-39kh",
    "description": "Contexte : assurer un service de site reliability engineering au sein d'un domaine de la production informatique, pour la gestion d'applications à dominante open, du build au run, dans un contexte agile et agile à l'échelle (participation aux cérémonies côté IT métier). Le parc applicatif combine des applications 100 % mainframe, 100 % open et mixtes open / mainframe. Missions Gestion de l'intégra",
+   "country": "",
+   "firstSeen": "2026-12-24T18:43:27+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy1tn7ny3p4a01ebfonl57az",
+   "title": "Expert exploitation SharePoint Server - Run, patching et certificats",
+   "company": "Visian",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FULL_TIME",
+   "salary": "",
+   "remoteHint": false,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-24T17:14:27.606Z",
+   "url": "https://www.collective.work/job/expert-exploitation-sharepoint-server-run-patching-et-certificats-mett",
+   "description": "Objectifs Apporter l'expertise SharePoint Server on-premise de la ferme (cœur de la prestation). Exécuter et fiabiliser les opérations récurrentes du run. Bénéficier de l'expertise Windows et Azure pour monter en compétence sur le contexte Azure des fermes exploitées. Participer à la continuité de service et au test de reprise annuel, et renforcer la disponibilité pendant les périodes critiques. R",
    "country": "",
    "firstSeen": "2026-12-24T18:43:27+00:00"
   },
@@ -485,22 +500,6 @@
    "firstSeen": "2026-12-24T11:27:45+00:00"
   },
   {
-   "source": "Collective",
-   "id": "collective-cmy1bymsk56j601csdj0hgq5d",
-   "title": "Ingénieur Systèmes et Réseaux (H/F)",
-   "company": "Celad",
-   "location": "{\"fullNameEnglish\": \"56100 Lorient, France\", \"fullNameFrench\": \"56100 Lorient, France\"}",
-   "contract": "FULL_TIME",
-   "salary": "35000/42000 € ",
-   "remoteHint": false,
-   "workPreferences": "[\"ON_SITE\"]",
-   "published": "2026-12-24T08:59:27.340Z",
-   "url": "https://www.collective.work/job/ingenieur-systemes-et-reseaux-hf-jd6x",
-   "description": "Envie d’un nouveau challenge... CELAD vous attend ! &nbsp; Nous poursuivons notre développement et recherchons actuellement un(e) Ingénieur Systèmes et Réseaux H/F pour intervenir chez un de nos clients. &nbsp; Contexte&nbsp;: &nbsp; Dans le cadre du renforcement des équipes IT, nous recherchons un Ingénieur Systèmes et Réseaux. Vous interviendrez sur les infrastructures informatiques afin de cont",
-   "country": "",
-   "firstSeen": "2026-12-24T11:27:45+00:00"
-  },
-  {
    "source": "Himalayas",
    "id": "himalayas-obs-freelance-devops-engineer-swiss-drupal-hosting-and-kubernetes-m-f-d-part-tim",
    "title": "Freelance DevOps Engineer, Swiss Drupal hosting and Kubernetes (m/f/d), part-tim",
@@ -514,6 +513,22 @@
    "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. Since 2026 we maintain and develop the decoupled Drupal 10 platform of Kantonsspital Baden, with a Next.js front end on a CDN, which we took over from the previous agency. We are bidding for a multi-year operations contract with a large Swiss healthcare organisation in a public procurement: takeover",
    "country": "",
    "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-24T11:27:45+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy1bymsk56j601csdj0hgq5d",
+   "title": "Ingénieur Systèmes et Réseaux (H/F)",
+   "company": "Celad",
+   "location": "{\"fullNameEnglish\": \"56100 Lorient, France\", \"fullNameFrench\": \"56100 Lorient, France\"}",
+   "contract": "FULL_TIME",
+   "salary": "35000/42000 € ",
+   "remoteHint": false,
+   "workPreferences": "[\"ON_SITE\"]",
+   "published": "2026-12-24T08:59:27.340Z",
+   "url": "https://www.collective.work/job/ingenieur-systemes-et-reseaux-hf-jd6x",
+   "description": "Envie d’un nouveau challenge... CELAD vous attend ! &nbsp; Nous poursuivons notre développement et recherchons actuellement un(e) Ingénieur Systèmes et Réseaux H/F pour intervenir chez un de nos clients. &nbsp; Contexte&nbsp;: &nbsp; Dans le cadre du renforcement des équipes IT, nous recherchons un Ingénieur Systèmes et Réseaux. Vous interviendrez sur les infrastructures informatiques afin de cont",
+   "country": "",
    "firstSeen": "2026-12-24T11:27:45+00:00"
   },
   {
@@ -2069,20 +2084,6 @@
    "firstSeen": "2026-12-22T11:33:38+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57630869",
-   "title": "Junior Data Engineer",
-   "company": "Robert Half",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "01/12/2026",
-   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
-   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive in",
-   "firstSeen": "2026-12-22T02:08:00+00:00"
-  },
-  {
    "source": "Working Nomads",
    "id": "workingnomads-2115893",
    "title": "Senior Data Engineer",
@@ -2155,6 +2156,20 @@
    "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
    "description": "",
    "country": "",
+   "firstSeen": "2026-12-22T02:08:00+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57630869",
+   "title": "Junior Data Engineer",
+   "company": "Robert Half",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "01/12/2026",
+   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
+   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive in",
    "firstSeen": "2026-12-22T02:08:00+00:00"
   },
   {

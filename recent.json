@@ -1,20 +1,23 @@
 {
- "generatedAt": "2026-12-26T20:07:07+00:00",
+ "generatedAt": "2026-12-26T23:39:26+00:00",
  "windowDays": 3,
  "counts": {
-  "Jobicy": 54,
+  "Jobicy": 56,
   "Collective": 213,
   "We Work Remotely": 177,
-  "Reed": 137,
   "RemoteOK": 10,
+  "Reed": 137,
   "Himalayas": 51,
   "Indeed": 14,
-  "Freelance-Informatique": 17,
+  "Freelance-Informatique": 14,
   "Working Nomads": 9,
   "Greenhouse": 35
  },
  "errors": [
   "France Travail token: HTTP 400 invalid_client: Client authentication failed",
+  "Freelance-Informatique page: URLError",
+  "Freelance-Informatique page: URLError",
+  "Freelance-Informatique page: URLError",
   "ITJobsWatch page: HTTP 404",
   "Morson: no job data read from morson.com/jobs/it-and-digital/contract/england/devops-engin (needs a custom parser or is blocked)",
   "Jefferson Frank page: HTTP 403",
@@ -30,9 +33,40 @@
   "Justjoin.it: no job data read from justjoin.it/job-offers/remote/devops (needs a custom parser or is blocked)",
   "Arc: no job data read from arc.dev/remote-jobs?q=devops (needs a custom parser or is blocked)",
   "Xebia Poland: HTTPError",
-  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
+  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel",
+  "Apify JobServe United Kingdom DevOps: HTTP 401 User was not found or authentication token is not valid"
  ],
  "jobs": [
+  {
+   "source": "Jobicy",
+   "id": "jobicy-171914",
+   "title": "Site Reliability Engineer in Network Infrastructure",
+   "company": "Nebius",
+   "location": "Europe",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-26T18:01:12+00:00",
+   "url": "https://jobicy.com/jobs/171914-site-reliability-engineer-in-network-infrastructure-3",
+   "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-26T23:39:26+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-171906",
+   "title": "Senior/Staff Site Reliability Engineer (Server Infrastructure)",
+   "company": "Nebius",
+   "location": "Czechia,  Finland,  Germany,  Netherlands,  UK",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-26T18:00:44+00:00",
+   "url": "https://jobicy.com/jobs/171906-senior-staff-site-reliability-engineer-server-infrastructure-2",
+   "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-26T23:39:26+00:00"
+  },
   {
    "source": "Jobicy",
    "id": "jobicy-171867",
@@ -95,20 +129,6 @@
    "firstSeen": "2026-12-26T14:53:37+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57669559",
-   "title": "Nutanix Infrastructure Engineer",
-   "company": "VIQU IT Recruitment",
-   "location": "RH11RB",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
-   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on pro",
-   "firstSeen": "2026-12-26T05:50:11+00:00"
-  },
-  {
    "source": "Jobicy",
    "id": "jobicy-171695",
    "title": "Sr Data Platform Engineer",
@@ -151,6 +171,20 @@
    "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
    "country": "",
+   "firstSeen": "2026-12-26T05:50:11+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57669559",
+   "title": "Nutanix Infrastructure Engineer",
+   "company": "VIQU IT Recruitment",
+   "location": "RH11RB",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
+   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on pro",
    "firstSeen": "2026-12-26T05:50:11+00:00"
   },
   {
@@ -489,22 +523,6 @@
   },
   {
    "source": "Collective",
-   "id": "collective-cmy1um2yg3t6w01fk9qcn3lds",
-   "title": "Expert IoT AWS Backend Java Spring Boot (Lille)",
-   "company": "NaxoTech",
-   "location": "{\"fullNameEnglish\": \"Lille, France\", \"fullNameFrench\": \"Lille, France\"}",
-   "contract": "FREELANCE",
-   "salary": "585",
-   "remoteHint": false,
-   "workPreferences": "[\"HYBRID\"]",
-   "published": "2026-12-24T17:41:34.463Z",
-   "url": "https://www.collective.work/job/expert-iot-aws-backend-java-spring-boot-lille-m4vg",
-   "description": "Contexte Mission longue, en hybride. L’équipe couvre l’ensemble de la stack technique, du cloud à l’embarqué en passant par le mobile, afin de fournir une solution complète aux utilisateurs. La mission porte sur l’accélération des développements autour de la stack IoT, de nouvelles APIs REST et de plusieurs Back For Front. Missions principales Dans un contexte agile, contribuer au développement de",
-   "country": "",
-   "firstSeen": "2026-12-24T18:43:27+00:00"
-  },
-  {
-   "source": "Collective",
    "id": "collective-cmy1um0qz3syd01f2dvsl0q08",
    "title": "Expert IoT AWS Backend Java Spring Boot (Paris)",
    "company": "NaxoTech",
@@ -515,6 +533,22 @@
    "workPreferences": "[\"HYBRID\"]",
    "published": "2026-12-24T17:41:31.603Z",
    "url": "https://www.collective.work/job/expert-iot-aws-backend-java-spring-boot-paris-nq1u",
+   "description": "Contexte Mission longue, en hybride. L’équipe couvre l’ensemble de la stack technique, du cloud à l’embarqué en passant par le mobile, afin de fournir une solution complète aux utilisateurs. La mission porte sur l’accélération des développements autour de la stack IoT, de nouvelles APIs REST et de plusieurs Back For Front. Missions principales Dans un contexte agile, contribuer au développement de",
+   "country": "",
+   "firstSeen": "2026-12-24T18:43:27+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy1um2yg3t6w01fk9qcn3lds",
+   "title": "Expert IoT AWS Backend Java Spring Boot (Lille)",
+   "company": "NaxoTech",
+   "location": "{\"fullNameEnglish\": \"Lille, France\", \"fullNameFrench\": \"Lille, France\"}",
+   "contract": "FREELANCE",
+   "salary": "585",
+   "remoteHint": false,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-24T17:41:34.463Z",
+   "url": "https://www.collective.work/job/expert-iot-aws-backend-java-spring-boot-lille-m4vg",
    "description": "Contexte Mission longue, en hybride. L’équipe couvre l’ensemble de la stack technique, du cloud à l’embarqué en passant par le mobile, afin de fournir une solution complète aux utilisateurs. La mission porte sur l’accélération des développements autour de la stack IoT, de nouvelles APIs REST et de plusieurs Back For Front. Missions principales Dans un contexte agile, contribuer au développement de",
    "country": "",
    "firstSeen": "2026-12-24T18:43:27+00:00"
@@ -532,22 +566,6 @@
    "published": "2026-12-24T17:14:27.606Z",
    "url": "https://www.collective.work/job/expert-exploitation-sharepoint-server-run-patching-et-certificats-mett",
    "description": "Objectifs Apporter l'expertise SharePoint Server on-premise de la ferme (cœur de la prestation). Exécuter et fiabiliser les opérations récurrentes du run. Bénéficier de l'expertise Windows et Azure pour monter en compétence sur le contexte Azure des fermes exploitées. Participer à la continuité de service et au test de reprise annuel, et renforcer la disponibilité pendant les périodes critiques. R",
-   "country": "",
-   "firstSeen": "2026-12-24T18:43:27+00:00"
-  },
-  {
-   "source": "Collective",
-   "id": "collective-cmy1kiuqb1bo501fmdh84dm26",
-   "title": "Développeur Mobile KMP & IA / Scrum Master ",
-   "company": "Wikeys Benelux",
-   "location": "{\"fullNameEnglish\": \"Brussels, Belgium\", \"fullNameFrench\": \"Bruxelles, Belgique\"}",
-   "contract": "FREELANCE",
-   "salary": "",
-   "remoteHint": false,
-   "workPreferences": "[\"HYBRID\"]",
-   "published": "2026-12-24T12:59:07.673Z",
-   "url": "https://www.collective.work/job/developpeur-mobile-kmp-and-ia-scrum-master-coel",
-   "description": "Dans le cadre d'un programme stratégique de transformation digitale, notre client, un acteur majeur du secteur des transports et des services publics en Belgique, recherche un Senior Mobile Developer spécialisé en Kotlin Multiplatform (KMP), avec une expérience en Scrum Master . Vous rejoindrez une équipe Agile chargée de concevoir et développer une nouvelle génération d'application mobile à desti",
    "country": "",
    "firstSeen": "2026-12-24T18:43:27+00:00"
   },
@@ -580,6 +598,22 @@
    "published": "2026-12-24T17:14:16.901Z",
    "url": "https://www.collective.work/job/ingenieur-cloud-kubernetes-paas-et-terraform-wi6g",
    "description": "Contexte technique : participation aux évolutions de la plateforme PaaS sur IBM Cloud (IKS et services PaaS), avec Docker, Kubernetes et Terraform. Maîtrise de Kubernetes et de son écosystème, de Terraform (infrastructure as code). Astreintes à prévoir. Description des activités : le centre de compétences cloud intègre un cloud public dans le système d'information d'une grande banque. Il pilote la",
+   "country": "",
+   "firstSeen": "2026-12-24T18:43:27+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy1kiuqb1bo501fmdh84dm26",
+   "title": "Développeur Mobile KMP & IA / Scrum Master ",
+   "company": "Wikeys Benelux",
+   "location": "{\"fullNameEnglish\": \"Brussels, Belgium\", \"fullNameFrench\": \"Bruxelles, Belgique\"}",
+   "contract": "FREELANCE",
+   "salary": "",
+   "remoteHint": false,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-24T12:59:07.673Z",
+   "url": "https://www.collective.work/job/developpeur-mobile-kmp-and-ia-scrum-master-coel",
+   "description": "Dans le cadre d'un programme stratégique de transformation digitale, notre client, un acteur majeur du secteur des transports et des services publics en Belgique, recherche un Senior Mobile Developer spécialisé en Kotlin Multiplatform (KMP), avec une expérience en Scrum Master . Vous rejoindrez une équipe Agile chargée de concevoir et développer une nouvelle génération d'application mobile à desti",
    "country": "",
    "firstSeen": "2026-12-24T18:43:27+00:00"
   },
@@ -709,22 +743,6 @@
    "firstSeen": "2026-12-24T11:27:45+00:00"
   },
   {
-   "source": "Collective",
-   "id": "collective-cmy1d3dn25ivq01c40stwewm1",
-   "title": "Release Manager / DevOps CI/CD (H/F)",
-   "company": "Celad",
-   "location": "{\"fullNameEnglish\": \"Rennes, France\", \"fullNameFrench\": \"Rennes, France\"}",
-   "contract": "FULL_TIME",
-   "salary": "38000/45000 €",
-   "remoteHint": false,
-   "workPreferences": "[\"ON_SITE\"]",
-   "published": "2026-12-24T09:31:08.454Z",
-   "url": "https://www.collective.work/job/release-manager-devops-cicd-hf-ig52",
-   "description": "Envie d’un nouveau challenge... CELAD vous attend ! &nbsp; Nous poursuivons notre développement et recherchons actuellement un(e) Release Manager / DevOps CI/CD H/F pour intervenir chez un de nos clients. &nbsp; Contexte&nbsp;: &nbsp; Vous interviendrez sur un projet intégrant des technologies d’intelligence artificielle conversationnelle et des agents IA, au sein d’un environnement technique inte",
-   "country": "",
-   "firstSeen": "2026-12-24T11:27:45+00:00"
-  },
-  {
    "source": "Himalayas",
    "id": "himalayas-obs-freelance-devops-engineer-swiss-drupal-hosting-and-kubernetes-m-f-d-part-tim",
    "title": "Freelance DevOps Engineer, Swiss Drupal hosting and Kubernetes (m/f/d), part-tim",
@@ -738,6 +756,22 @@
    "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. Since 2026 we maintain and develop the decoupled Drupal 10 platform of Kantonsspital Baden, with a Next.js front end on a CDN, which we took over from the previous agency. We are bidding for a multi-year operations contract with a large Swiss healthcare organisation in a public procurement: takeover",
    "country": "",
    "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-24T11:27:45+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy1d3dn25ivq01c40stwewm1",
+   "title": "Release Manager / DevOps CI/CD (H/F)",
+   "company": "Celad",
+   "location": "{\"fullNameEnglish\": \"Rennes, France\", \"fullNameFrench\": \"Rennes, France\"}",
+   "contract": "FULL_TIME",
+   "salary": "38000/45000 €",
+   "remoteHint": false,
+   "workPreferences": "[\"ON_SITE\"]",
+   "published": "2026-12-24T09:31:08.454Z",
+   "url": "https://www.collective.work/job/release-manager-devops-cicd-hf-ig52",
+   "description": "Envie d’un nouveau challenge... CELAD vous attend ! &nbsp; Nous poursuivons notre développement et recherchons actuellement un(e) Release Manager / DevOps CI/CD H/F pour intervenir chez un de nos clients. &nbsp; Contexte&nbsp;: &nbsp; Vous interviendrez sur un projet intégrant des technologies d’intelligence artificielle conversationnelle et des agents IA, au sein d’un environnement technique inte",
+   "country": "",
    "firstSeen": "2026-12-24T11:27:45+00:00"
   },
   {

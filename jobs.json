@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-27T15:19:27+00:00",
+ "generatedAt": "2026-12-27T20:39:20+00:00",
  "apifyAt": "2026-12-26T23:39:26+00:00",
  "counts": {
-  "Jobicy": 51,
+  "Jobicy": 53,
   "Freelance-Informatique": 17,
   "Himalayas": 51,
   "Collective": 211,
-  "We Work Remotely": 168,
-  "RemoteOK": 10,
+  "We Work Remotely": 166,
   "Reed": 137,
+  "RemoteOK": 10,
   "Indeed": 14,
   "Working Nomads": 9,
   "Greenhouse": 35
@@ -33,6 +33,36 @@
   "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
  ],
  "jobs": [
+  {
+   "source": "Jobicy",
+   "id": "jobicy-172228",
+   "title": "Senior Software Engineer, Cloud Infrastructure / SRE",
+   "company": "Oscar",
+   "location": "USA",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-27T16:36:46+00:00",
+   "url": "https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre",
+   "description": "Hi, we're Oscar. We're hiring a Senior Software Engineer, Cloud Infrastructure / SRE to join our Engineering team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-27T20:39:20+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-172195",
+   "title": "Senior Azure Platform / DevOps Engineer",
+   "company": "Makai Labs",
+   "location": "USA",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-27T14:36:05+00:00",
+   "url": "https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2",
+   "description": "Senior Azure Platform / DevOps Engineer About Makai Makai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. We help businesses with enterprise automation, human-machine teaming, product design and development, and market intelligence. Until now, people have had to learn and adapt to software. Makai creates solutions that adapt to&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-27T20:39:20+00:00"
+  },
   {
    "source": "Jobicy",
    "id": "jobicy-172131",
@@ -216,6 +246,20 @@
    "firstSeen": "2026-12-26T14:53:37+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57669559",
+   "title": "Nutanix Infrastructure Engineer",
+   "company": "VIQU IT Recruitment",
+   "location": "RH11RB",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
+   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
+   "firstSeen": "2026-12-26T05:50:11+00:00"
+  },
+  {
    "source": "Jobicy",
    "id": "jobicy-171695",
    "title": "Sr Data Platform Engineer",
@@ -258,20 +302,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers",
    "country": "",
-   "firstSeen": "2026-12-26T05:50:11+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57669559",
-   "title": "Nutanix Infrastructure Engineer",
-   "company": "VIQU IT Recruitment",
-   "location": "RH11RB",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
-   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
    "firstSeen": "2026-12-26T05:50:11+00:00"
   },
   {
@@ -642,22 +672,6 @@
   },
   {
    "source": "Collective",
-   "id": "collective-cmy1tmzej3ro101fw7o0g61p1",
-   "title": "Ingénieur Cloud Kubernetes - PaaS et Terraform",
-   "company": "Visian",
-   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
-   "contract": "FULL_TIME",
-   "salary": "",
-   "remoteHint": false,
-   "workPreferences": "[\"HYBRID\"]",
-   "published": "2026-12-24T17:14:16.901Z",
-   "url": "https://www.collective.work/job/ingenieur-cloud-kubernetes-paas-et-terraform-wi6g",
-   "description": "Contexte technique : participation aux évolutions de la plateforme PaaS sur IBM Cloud (IKS et services PaaS), avec Docker, Kubernetes et Terraform. Maîtrise de Kubernetes et de son écosystème, de Terraform (infrastructure as code). Astreintes à prévoir. Description des activités : le centre de compétences cloud intègre un cloud public dans le système d'information d'une grande banque. Il pilote la mise en œuvre du réseau, des offres (Kubernetes, Kafka, PostgreSQL, etc.) et leur sécurisation selon les standards du groupe, dans un monde bancaire régulé. Il sert de « broker » cloud : il met à disposition des ressources prêtes à l'emploi, sécurisées, intégrées et à la demande, pour que les dével",
-   "country": "",
-   "firstSeen": "2026-12-24T18:43:27+00:00"
-  },
-  {
-   "source": "Collective",
    "id": "collective-cmy1tn3l53o5n01fogh2n8bdr",
    "title": "Ingénieur SRE applicatif - Build, run et monitoring",
    "company": "Visian",
@@ -685,6 +699,22 @@
    "published": "2026-12-24T17:14:27.606Z",
    "url": "https://www.collective.work/job/expert-exploitation-sharepoint-server-run-patching-et-certificats-mett",
    "description": "Objectifs Apporter l'expertise SharePoint Server on-premise de la ferme (cœur de la prestation). Exécuter et fiabiliser les opérations récurrentes du run. Bénéficier de l'expertise Windows et Azure pour monter en compétence sur le contexte Azure des fermes exploitées. Participer à la continuité de service et au test de reprise annuel, et renforcer la disponibilité pendant les périodes critiques. Rôle Contrôles quotidiens : disponibilité de l'application, alertes Azure Monitor, CPU de production, services Windows / IIS / SharePoint, backends Application Gateway, jobs de sauvegarde et SQL MI. Revues hebdomadaires : incidents récurrents, Health Analyzer, Timer Jobs, crawls de recherche, analyse",
+   "country": "",
+   "firstSeen": "2026-12-24T18:43:27+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy1tmzej3ro101fw7o0g61p1",
+   "title": "Ingénieur Cloud Kubernetes - PaaS et Terraform",
+   "company": "Visian",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FULL_TIME",
+   "salary": "",
+   "remoteHint": false,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-24T17:14:16.901Z",
+   "url": "https://www.collective.work/job/ingenieur-cloud-kubernetes-paas-et-terraform-wi6g",
+   "description": "Contexte technique : participation aux évolutions de la plateforme PaaS sur IBM Cloud (IKS et services PaaS), avec Docker, Kubernetes et Terraform. Maîtrise de Kubernetes et de son écosystème, de Terraform (infrastructure as code). Astreintes à prévoir. Description des activités : le centre de compétences cloud intègre un cloud public dans le système d'information d'une grande banque. Il pilote la mise en œuvre du réseau, des offres (Kubernetes, Kafka, PostgreSQL, etc.) et leur sécurisation selon les standards du groupe, dans un monde bancaire régulé. Il sert de « broker » cloud : il met à disposition des ressources prêtes à l'emploi, sécurisées, intégrées et à la demande, pour que les dével",
    "country": "",
    "firstSeen": "2026-12-24T18:43:27+00:00"
   },
@@ -1470,21 +1500,6 @@
   },
   {
    "source": "Jobicy",
-   "id": "jobicy-170586",
-   "title": "Senior Director, Engineering – Retail Platform",
-   "company": "Lightspeed Commerce",
-   "location": "Canada",
-   "contract": "Full-Time",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-23T02:52:11+00:00",
-   "url": "https://jobicy.com/jobs/170586-senior-director-engineering-retail-platform",
-   "description": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We are looking for a Senior Director of Engineering to lead and transform our Platform and Quality Assurance organization. As Senior Director, Engineering – Retail Platform,&hellip;",
-   "country": "",
-   "firstSeen": "2026-12-23T11:27:28+00:00"
-  },
-  {
-   "source": "Jobicy",
    "id": "jobicy-170723",
    "title": "Senior Site Reliability Engineer II, Infrastructure (AI Native)",
    "company": "Life360",
@@ -1510,6 +1525,21 @@
    "published": "2026-12-22T01:20:07+00:00",
    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is ",
+   "country": "",
+   "firstSeen": "2026-12-23T11:27:28+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-170586",
+   "title": "Senior Director, Engineering – Retail Platform",
+   "company": "Lightspeed Commerce",
+   "location": "Canada",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-23T02:52:11+00:00",
+   "url": "https://jobicy.com/jobs/170586-senior-director-engineering-retail-platform",
+   "description": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We are looking for a Senior Director of Engineering to lead and transform our Platform and Quality Assurance organization. As Senior Director, Engineering – Retail Platform,&hellip;",
    "country": "",
    "firstSeen": "2026-12-23T11:27:28+00:00"
   },
@@ -2478,6 +2508,20 @@
    "firstSeen": "2026-12-22T11:33:38+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57630869",
+   "title": "Junior Data Engineer",
+   "company": "Robert Half",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "01/12/2026",
+   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
+   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
+   "firstSeen": "2026-12-22T02:08:00+00:00"
+  },
+  {
    "source": "Working Nomads",
    "id": "workingnomads-2115893",
    "title": "Senior Data Engineer",
@@ -2550,20 +2594,6 @@
    "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
    "description": "",
    "country": "",
-   "firstSeen": "2026-12-22T02:08:00+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57630869",
-   "title": "Junior Data Engineer",
-   "company": "Robert Half",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "01/12/2026",
-   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
-   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
    "firstSeen": "2026-12-22T02:08:00+00:00"
   },
   {
@@ -8816,36 +8846,6 @@
    "published": "Sat, 28 Nov 2026 18:31:45 +0000",
    "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.&nbsp; ",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-coder-technologies-inc-senior-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Senior Platform Engineer",
-   "company": "Coder Technologies Inc.",
-   "location": "USA Only",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Fri, 27 Nov 2026 18:40:41 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: United States As a Senior Platform Engineer at Coder, you will own the infrastructure Coder's own engineers build on every day. Our internal environments run the same deployment path we publish for customers, so when something does not hold up at our scale, we find it before a customer does. We avoid building anything so specific to ourselves that a customer could not run the same thing. Platform Engineering owns three areas. We run the internal environments our engineers develop in, the self-service environments our field teams use to demo Coder, and the release pipeline that publishes every Coder artifact. You will take ownership of components across these and stay accountabl",
-   "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "We Work Remotely",
-   "id": "weworkremotely-keeper-security-enterprise-sales-executive-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "title": "Enterprise Sales Executive (UK)",
-   "company": "Keeper Security",
-   "location": "Anywhere in the World",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "Fri, 27 Nov 2026 18:32:51 +0000",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "description": "Headquarters: Remote, UK Description Keeper is hiring a driven Enterprise Sales Executive to join our high producing global B2B sales division. Qualified candidates must permanently reside in the UK. This is a fully remote position for those residing in the UK. Keeper’s cybersecurity software is trusted by millions of people and thousands of organisations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play a key role in our continued growth! About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organisations and millions of people in ",
    "country": "",
    "firstSeen": "2026-12-05T07:42:36+00:00"
   },

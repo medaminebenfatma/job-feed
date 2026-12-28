@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-27T20:39:20+00:00",
+ "generatedAt": "2026-12-28T06:25:07+00:00",
  "windowDays": 3,
  "counts": {
-  "Jobicy": 53,
-  "Freelance-Informatique": 17,
+  "Reed": 138,
+  "Jobicy": 54,
   "Himalayas": 51,
+  "Freelance-Informatique": 17,
   "Collective": 211,
   "We Work Remotely": 166,
-  "Reed": 137,
   "RemoteOK": 10,
   "Indeed": 14,
   "Working Nomads": 9,
@@ -30,9 +30,71 @@
   "Justjoin.it: no job data read from justjoin.it/job-offers/remote/devops (needs a custom parser or is blocked)",
   "Arc: no job data read from arc.dev/remote-jobs?q=devops (needs a custom parser or is blocked)",
   "Xebia Poland: HTTPError",
-  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
+  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel",
+  "Apify JobServe United Kingdom DevOps: HTTP 401 User was not found or authentication token is not valid"
  ],
  "jobs": [
+  {
+   "source": "Reed",
+   "id": "reed-57714045",
+   "title": "DevOps Engineer - Security Cleared",
+   "company": "VIQU IT Recruitment",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "700.0–725.0 GBP",
+   "remoteHint": false,
+   "published": "28/12/2026",
+   "url": "https://www.reed.co.uk/jobs/devops-engineer-security-cleared/57714045",
+   "description": "DevOps Engineer - Security Cleared - London - Hybrid - Inside IR35 DevOps Engineer with valid and transferrable SC Clearance with a background of supporting critical infrastructure environments such as defence or blue light services, you will join an engineering team responsible for maintaining secure, reliable and high performing services - that underpin the core system, you will enjoy problem so",
+   "firstSeen": "2026-12-28T06:25:07+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-172319",
+   "title": "Staff Platform Engineer",
+   "company": "iFIT",
+   "location": "USA",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-28T00:03:06+00:00",
+   "url": "https://jobicy.com/jobs/172319-staff-platform-engineer-7",
+   "description": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of each person as it delivers immersive content that guides them&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-28T06:25:07+00:00"
+  },
+  {
+   "source": "Himalayas",
+   "id": "himalayas--5-games-jobs-principal-platform-engineer-java-typescript-microservices-ai-built",
+   "title": "Principal Platform Engineer (Java / TypeScript Microservices, AI-Built)",
+   "company": "High 5 Games",
+   "location": "98 countries incl. France · tz -8, -7, -6, -5, -4, -3.5, -3, -2, -1, 0, 1, 2, 3",
+   "contract": "Contractor",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-28T04:07:18+00:00",
+   "url": "https://himalayas.app/companies/high-5-games/jobs/principal-platform-engineer-java-typescript-microservices-ai-built?utm_source=api",
+   "description": "High 5 Casino and Lucky Bits Vegas are our own social and sweepstakes casinos, full of slots from our own studio, including Da Vinci Diamonds. Behind them runs a platform of microservices that handles purchases, wallets, game results and promotions in real time, around the clock. We're hiring several principal engineers to design the next generation of that platform and build it with AI: you desig",
+   "country": "",
+   "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-28T06:25:07+00:00"
+  },
+  {
+   "source": "Himalayas",
+   "id": "himalayas-ies-billigence-jobs-data-engineer-azure-databricks-near-shore-poland-eu-contract",
+   "title": "Data Engineer (Azure Databricks) - Near-shore Poland / EU - Contract",
+   "company": "Billigence",
+   "location": "52 countries incl. France · tz -1, 0, 1, 2, 3",
+   "contract": "Contractor",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-28T03:47:06+00:00",
+   "url": "https://himalayas.app/companies/billigence/jobs/data-engineer-azure-databricks-near-shore-poland-eu-contract?utm_source=api",
+   "description": "Who are we? Billigence is a boutique data consultancy with global outreach &amp; clientele, transforming the way organizations work with data. We leverage proven, cutting-edge technologies to design, tailor, and implement advanced Business Intelligence solutions with high added value across a wide range of applications from process digitization through to Cloud Data Warehousing, Visualisation, Dat",
+   "country": "",
+   "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-28T06:25:07+00:00"
+  },
   {
    "source": "Jobicy",
    "id": "jobicy-172228",
@@ -246,20 +308,6 @@
    "firstSeen": "2026-12-26T14:53:37+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57669559",
-   "title": "Nutanix Infrastructure Engineer",
-   "company": "VIQU IT Recruitment",
-   "location": "RH11RB",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
-   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on pro",
-   "firstSeen": "2026-12-26T05:50:11+00:00"
-  },
-  {
    "source": "Jobicy",
    "id": "jobicy-171695",
    "title": "Sr Data Platform Engineer",
@@ -302,6 +350,20 @@
    "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
    "country": "",
+   "firstSeen": "2026-12-26T05:50:11+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57669559",
+   "title": "Nutanix Infrastructure Engineer",
+   "company": "VIQU IT Recruitment",
+   "location": "RH11RB",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
+   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on pro",
    "firstSeen": "2026-12-26T05:50:11+00:00"
   },
   {
@@ -472,22 +534,6 @@
    "country": "",
    "via": "Himalayas (himalayas.app)",
    "firstSeen": "2026-12-25T15:42:29+00:00"
-  },
-  {
-   "source": "Himalayas",
-   "id": "himalayas-tps-himalayas-app-companies-flosum-jobs-fractional-recruiter-sales-and-marketing",
-   "title": "Fractional Recruiter, Sales and Marketing",
-   "company": "Flosum",
-   "location": "53 countries incl. France · tz -10, -9, -8, -7, -6, -5, -1, 0, 1, 2, 3, 14",
-   "contract": "Contractor",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-24T21:42:05+00:00",
-   "url": "https://himalayas.app/companies/flosum/jobs/fractional-recruiter-sales-and-marketing?utm_source=api",
-   "description": "About Flosum Flosum builds a Salesforce native DevOps and release management platform. Enterprise teams use us to manage deployments, data migration, backup and compliance entirely inside Salesforce, without moving metadata or data outside the platform. We work with large, often highly regulated organisations that hold Salesforce to a serious standard. We are scaling our commercial organisation ac",
-   "country": "",
-   "via": "Himalayas (himalayas.app)",
-   "firstSeen": "2026-12-25T00:13:48+00:00"
   }
  ]
 }

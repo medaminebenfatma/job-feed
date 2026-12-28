@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-27T20:39:20+00:00",
- "apifyAt": "2026-12-26T23:39:26+00:00",
+ "generatedAt": "2026-12-28T06:25:07+00:00",
+ "apifyAt": "2026-12-28T06:25:07+00:00",
  "counts": {
-  "Jobicy": 53,
-  "Freelance-Informatique": 17,
+  "Reed": 138,
+  "Jobicy": 54,
   "Himalayas": 51,
+  "Freelance-Informatique": 17,
   "Collective": 211,
   "We Work Remotely": 166,
-  "Reed": 137,
   "RemoteOK": 10,
   "Indeed": 14,
   "Working Nomads": 9,
@@ -30,9 +30,71 @@
   "Justjoin.it: no job data read from justjoin.it/job-offers/remote/devops (needs a custom parser or is blocked)",
   "Arc: no job data read from arc.dev/remote-jobs?q=devops (needs a custom parser or is blocked)",
   "Xebia Poland: HTTPError",
-  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
+  "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel",
+  "Apify JobServe United Kingdom DevOps: HTTP 401 User was not found or authentication token is not valid"
  ],
  "jobs": [
+  {
+   "source": "Reed",
+   "id": "reed-57714045",
+   "title": "DevOps Engineer - Security Cleared",
+   "company": "VIQU IT Recruitment",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "700.0–725.0 GBP",
+   "remoteHint": false,
+   "published": "28/12/2026",
+   "url": "https://www.reed.co.uk/jobs/devops-engineer-security-cleared/57714045",
+   "description": "DevOps Engineer - Security Cleared - London - Hybrid - Inside IR35 DevOps Engineer with valid and transferrable SC Clearance with a background of supporting critical infrastructure environments such as defence or blue light services, you will join an engineering team responsible for maintaining secure, reliable and high performing services - that underpin the core system, you will enjoy problem solving, automation and working in an agile environ...",
+   "firstSeen": "2026-12-28T06:25:07+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-172319",
+   "title": "Staff Platform Engineer",
+   "company": "iFIT",
+   "location": "USA",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-28T00:03:06+00:00",
+   "url": "https://jobicy.com/jobs/172319-staff-platform-engineer-7",
+   "description": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of each person as it delivers immersive content that guides them&hellip;",
+   "country": "",
+   "firstSeen": "2026-12-28T06:25:07+00:00"
+  },
+  {
+   "source": "Himalayas",
+   "id": "himalayas--5-games-jobs-principal-platform-engineer-java-typescript-microservices-ai-built",
+   "title": "Principal Platform Engineer (Java / TypeScript Microservices, AI-Built)",
+   "company": "High 5 Games",
+   "location": "98 countries incl. France · tz -8, -7, -6, -5, -4, -3.5, -3, -2, -1, 0, 1, 2, 3",
+   "contract": "Contractor",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-28T04:07:18+00:00",
+   "url": "https://himalayas.app/companies/high-5-games/jobs/principal-platform-engineer-java-typescript-microservices-ai-built?utm_source=api",
+   "description": "High 5 Casino and Lucky Bits Vegas are our own social and sweepstakes casinos, full of slots from our own studio, including Da Vinci Diamonds. Behind them runs a platform of microservices that handles purchases, wallets, game results and promotions in real time, around the clock. We're hiring several principal engineers to design the next generation of that platform and build it with AI: you design the services, AI coding agents generate much of the code in Java and, where it fits, TypeScript, and you own the result in production. AI is a big part of this job It's the core of the role. You'll use AI coding agents every day to generate services, tests and infrastructure from your designs, rev",
+   "country": "",
+   "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-28T06:25:07+00:00"
+  },
+  {
+   "source": "Himalayas",
+   "id": "himalayas-ies-billigence-jobs-data-engineer-azure-databricks-near-shore-poland-eu-contract",
+   "title": "Data Engineer (Azure Databricks) - Near-shore Poland / EU - Contract",
+   "company": "Billigence",
+   "location": "52 countries incl. France · tz -1, 0, 1, 2, 3",
+   "contract": "Contractor",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-28T03:47:06+00:00",
+   "url": "https://himalayas.app/companies/billigence/jobs/data-engineer-azure-databricks-near-shore-poland-eu-contract?utm_source=api",
+   "description": "Who are we? Billigence is a boutique data consultancy with global outreach &amp; clientele, transforming the way organizations work with data. We leverage proven, cutting-edge technologies to design, tailor, and implement advanced Business Intelligence solutions with high added value across a wide range of applications from process digitization through to Cloud Data Warehousing, Visualisation, Data Science and Engineering, or Data Governance. Headquartered in Sydney, Australia with offices around the world, we help clients navigate difficult business conditions, remove inefficiencies, and enable scalable adoption of analytics culture. About the role We are looking for a Data Engineer with 3 ",
+   "country": "",
+   "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-28T06:25:07+00:00"
+  },
   {
    "source": "Jobicy",
    "id": "jobicy-172228",
@@ -246,20 +308,6 @@
    "firstSeen": "2026-12-26T14:53:37+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57669559",
-   "title": "Nutanix Infrastructure Engineer",
-   "company": "VIQU IT Recruitment",
-   "location": "RH11RB",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
-   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
-   "firstSeen": "2026-12-26T05:50:11+00:00"
-  },
-  {
    "source": "Jobicy",
    "id": "jobicy-171695",
    "title": "Sr Data Platform Engineer",
@@ -302,6 +350,20 @@
    "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers",
    "country": "",
+   "firstSeen": "2026-12-26T05:50:11+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57669559",
+   "title": "Nutanix Infrastructure Engineer",
+   "company": "VIQU IT Recruitment",
+   "location": "RH11RB",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
+   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
    "firstSeen": "2026-12-26T05:50:11+00:00"
   },
   {
@@ -672,22 +734,6 @@
   },
   {
    "source": "Collective",
-   "id": "collective-cmy1tn3l53o5n01fogh2n8bdr",
-   "title": "Ingénieur SRE applicatif - Build, run et monitoring",
-   "company": "Visian",
-   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
-   "contract": "FULL_TIME",
-   "salary": "",
-   "remoteHint": false,
-   "workPreferences": "[\"HYBRID\"]",
-   "published": "2026-12-24T17:14:22.324Z",
-   "url": "https://www.collective.work/job/ingenieur-sre-applicatif-build-run-et-monitoring-39kh",
-   "description": "Contexte : assurer un service de site reliability engineering au sein d'un domaine de la production informatique, pour la gestion d'applications à dominante open, du build au run, dans un contexte agile et agile à l'échelle (participation aux cérémonies côté IT métier). Le parc applicatif combine des applications 100 % mainframe, 100 % open et mixtes open / mainframe. Missions Gestion de l'intégration et de l'exploitation applicative pour les évolutions et les projets ; construction et mise à jour des environnements hors production et production. Réalisation des gestes techniques d'installation et de mise à jour d'applications ; mise à jour des consignes d'exploitation et contribution au pas",
-   "country": "",
-   "firstSeen": "2026-12-24T18:43:27+00:00"
-  },
-  {
-   "source": "Collective",
    "id": "collective-cmy1tn7ny3p4a01ebfonl57az",
    "title": "Expert exploitation SharePoint Server - Run, patching et certificats",
    "company": "Visian",
@@ -715,6 +761,22 @@
    "published": "2026-12-24T17:14:16.901Z",
    "url": "https://www.collective.work/job/ingenieur-cloud-kubernetes-paas-et-terraform-wi6g",
    "description": "Contexte technique : participation aux évolutions de la plateforme PaaS sur IBM Cloud (IKS et services PaaS), avec Docker, Kubernetes et Terraform. Maîtrise de Kubernetes et de son écosystème, de Terraform (infrastructure as code). Astreintes à prévoir. Description des activités : le centre de compétences cloud intègre un cloud public dans le système d'information d'une grande banque. Il pilote la mise en œuvre du réseau, des offres (Kubernetes, Kafka, PostgreSQL, etc.) et leur sécurisation selon les standards du groupe, dans un monde bancaire régulé. Il sert de « broker » cloud : il met à disposition des ressources prêtes à l'emploi, sécurisées, intégrées et à la demande, pour que les dével",
+   "country": "",
+   "firstSeen": "2026-12-24T18:43:27+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy1tn3l53o5n01fogh2n8bdr",
+   "title": "Ingénieur SRE applicatif - Build, run et monitoring",
+   "company": "Visian",
+   "location": "{\"fullNameEnglish\": \"Paris, France\", \"fullNameFrench\": \"Paris, France\"}",
+   "contract": "FULL_TIME",
+   "salary": "",
+   "remoteHint": false,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-24T17:14:22.324Z",
+   "url": "https://www.collective.work/job/ingenieur-sre-applicatif-build-run-et-monitoring-39kh",
+   "description": "Contexte : assurer un service de site reliability engineering au sein d'un domaine de la production informatique, pour la gestion d'applications à dominante open, du build au run, dans un contexte agile et agile à l'échelle (participation aux cérémonies côté IT métier). Le parc applicatif combine des applications 100 % mainframe, 100 % open et mixtes open / mainframe. Missions Gestion de l'intégration et de l'exploitation applicative pour les évolutions et les projets ; construction et mise à jour des environnements hors production et production. Réalisation des gestes techniques d'installation et de mise à jour d'applications ; mise à jour des consignes d'exploitation et contribution au pas",
    "country": "",
    "firstSeen": "2026-12-24T18:43:27+00:00"
   },
@@ -857,22 +919,6 @@
    "url": "https://www.collective.work/job/performance-engineer-lgi9",
    "description": "Q-Leap, a Luxembourg-based pure player in software quality specialised in QA, is looking for a Performance Engineer for a fintech company in the financial sector. The context Our client is building a platform based on a microservices architecture. No performance testing tool is in place yet: you will build the approach. Your role Test the performance of the microservices: load, scalability and endurance. Recommend the right performance testing tools and technologies, then set them up. Design test scenarios, analyse results and identify bottlenecks. Report findings to the development teams and suggest optimisations. Terms Long-term assignment in Luxembourg: 3 days on site, 2 days remote per w",
    "country": "",
-   "firstSeen": "2026-12-24T11:27:45+00:00"
-  },
-  {
-   "source": "Himalayas",
-   "id": "himalayas-obs-freelance-devops-engineer-swiss-drupal-hosting-and-kubernetes-m-f-d-part-tim",
-   "title": "Freelance DevOps Engineer, Swiss Drupal hosting and Kubernetes (m/f/d), part-tim",
-   "company": "B-works",
-   "location": "52 countries incl. France · tz -1, 0, 1, 2, 3",
-   "contract": "Contractor",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-24T09:12:08+00:00",
-   "url": "https://himalayas.app/companies/b-works/jobs/freelance-devops-engineer-swiss-drupal-hosting-and-kubernetes-m-f-d-part-tim?utm_source=api",
-   "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. Since 2026 we maintain and develop the decoupled Drupal 10 platform of Kantonsspital Baden, with a Next.js front end on a CDN, which we took over from the previous agency. We are bidding for a multi-year operations contract with a large Swiss healthcare organisation in a public procurement: takeover of an existing decoupled Drupal platform from the incumbent agency, migration into a Swiss hosting environment, then operations, maintenance, support and further development on demand for five years, with options to extend. Project lead, product owner and all client communication sit with B-works .",
-   "country": "",
-   "via": "Himalayas (himalayas.app)",
    "firstSeen": "2026-12-24T11:27:45+00:00"
   },
   {
@@ -1913,21 +1959,6 @@
    "firstSeen": "2026-12-22T19:17:27+00:00"
   },
   {
-   "source": "Jobicy",
-   "id": "jobicy-170491",
-   "title": "Site Reliability Engineer",
-   "company": "GoDaddy",
-   "location": "Bulgaria",
-   "contract": "Full-Time",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-22T11:25:44+00:00",
-   "url": "https://jobicy.com/jobs/170491-site-reliability-engineer-10",
-   "description": "Location Details: At GoDaddy the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely.​ Remote: This is a remote position, so you’ll be working remotely from your home. You&hellip;",
-   "country": "",
-   "firstSeen": "2026-12-22T19:17:27+00:00"
-  },
-  {
    "source": "Indeed",
    "id": "indeed-b55943790da66e2f",
    "title": "Ingénieur DevOps H/F",
@@ -1955,6 +1986,21 @@
    "url": "https://fr.indeed.com/viewjob?jk=b5138d437bfafcdb",
    "description": "",
    "country": "FR",
+   "firstSeen": "2026-12-22T19:17:27+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-170491",
+   "title": "Site Reliability Engineer",
+   "company": "GoDaddy",
+   "location": "Bulgaria",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-22T11:25:44+00:00",
+   "url": "https://jobicy.com/jobs/170491-site-reliability-engineer-10",
+   "description": "Location Details: At GoDaddy the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely.​ Remote: This is a remote position, so you’ll be working remotely from your home. You&hellip;",
+   "country": "",
    "firstSeen": "2026-12-22T19:17:27+00:00"
   },
   {
@@ -2508,20 +2554,6 @@
    "firstSeen": "2026-12-22T11:33:38+00:00"
   },
   {
-   "source": "Reed",
-   "id": "reed-57630869",
-   "title": "Junior Data Engineer",
-   "company": "Robert Half",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "01/12/2026",
-   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
-   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
-   "firstSeen": "2026-12-22T02:08:00+00:00"
-  },
-  {
    "source": "Working Nomads",
    "id": "workingnomads-2115893",
    "title": "Senior Data Engineer",
@@ -2594,6 +2626,20 @@
    "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
    "description": "",
    "country": "",
+   "firstSeen": "2026-12-22T02:08:00+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57630869",
+   "title": "Junior Data Engineer",
+   "company": "Robert Half",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "01/12/2026",
+   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
+   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
    "firstSeen": "2026-12-22T02:08:00+00:00"
   },
   {
@@ -3282,21 +3328,6 @@
    "firstSeen": "2026-12-21T17:53:52+00:00"
   },
   {
-   "source": "Jobicy",
-   "id": "jobicy-153599",
-   "title": "Infrastructure Engineer",
-   "company": "Bayesian Health",
-   "location": "USA",
-   "contract": "Full-Time",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-21T01:07:13+00:00",
-   "url": "https://jobicy.com/jobs/153599-infrastructure-engineer-3",
-   "description": "In Brief We’re a rapidly growing startup on a mission to make healthcare proactive by empowering physicians, nurses, and care team members with real-time data to save lives. You will build and maintain the infrastructure for the Bayesian platform and develop CI/CD to enable other team members such as software engineers, data scientists, etc. to&hellip;",
-   "country": "",
-   "firstSeen": "2026-12-21T05:36:44+00:00"
-  },
-  {
    "source": "Freelance-Informatique",
    "id": "freelance-informatique-mission-developpeur-data-azure-261203I002",
    "title": "Developpeur DATA Azure",
@@ -3324,6 +3355,21 @@
    "url": "https://www.freelance-informatique.fr/mission-developpeur-python-et-datastage-261203F001",
    "description": "Contexte de la mission Besoin d'un développeur Python/Datastage /BO pour effectuer les développements sur les technos ETL du SI Comptabilité, redévelopper dans les nouveaux usages les programmes datastage existants , notamment en Python/ travailler sur le passage en cloud AWS. Développer, maintenir et effectuer le support sur les traitements comptables en Datastage et BO. Participer aux migrations techniques / développements en Python les traitements ETL dans le cadre de la rationalisation du SI Comptable Objectifs et livrables Comptabilité bancaire Rapprochements comptabilité-Gestion Génération de CRES et écritures comptables Expérience de projets gérés avec une méthode agile Compétences de",
    "country": "FR",
+   "firstSeen": "2026-12-21T05:36:44+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-153599",
+   "title": "Infrastructure Engineer",
+   "company": "Bayesian Health",
+   "location": "USA",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-21T01:07:13+00:00",
+   "url": "https://jobicy.com/jobs/153599-infrastructure-engineer-3",
+   "description": "In Brief We’re a rapidly growing startup on a mission to make healthcare proactive by empowering physicians, nurses, and care team members with real-time data to save lives. You will build and maintain the infrastructure for the Bayesian platform and develop CI/CD to enable other team members such as software engineers, data scientists, etc. to&hellip;",
+   "country": "",
    "firstSeen": "2026-12-21T05:36:44+00:00"
   },
   {
@@ -4477,21 +4523,6 @@
    "firstSeen": "2026-12-17T20:33:42+00:00"
   },
   {
-   "source": "Freelance-Informatique",
-   "id": "freelance-informatique-mission-ingenieur-devsecops-automatisation-innovation-261126C007",
-   "title": "Ingénieur DevSecOps",
-   "company": "Freelance-Informatique",
-   "location": "Paris, Ile-de-France",
-   "contract": "CONTRACTOR",
-   "salary": "",
-   "remoteHint": false,
-   "published": "2026-11-26",
-   "url": "https://www.freelance-informatique.fr/mission-ingenieur-devsecops-automatisation-innovation-261126C007",
-   "description": "Nous recherchons un Ingénieur DevSecOps pour l'un de nos clients grand compte sur Paris. Démarrage : 15/12/2026 Descriptif Dans le cadre d'un projet stratégique de transformation IT au sein d'un grand acteur bancaire, nous recherchons un(e) Ingénieur DevSecOps / AppSec confirmé(e) pour accompagner l'industrialisation des pratiques de développement sécurisé et l'automatisation des chaînes de déploiement. Vos missions Au sein des équipes Innovation &amp;amp Development, vous interviendrez sur des enjeux majeurs de modernisation des plateformes de développement : Concevoir et automatiser des pipelines CI/CD sécurisés Développer des infrastructures as code (IaC) et des approches GitOps Intégrer ",
-   "country": "FR",
-   "firstSeen": "2026-12-17T20:33:42+00:00"
-  },
-  {
    "source": "Himalayas",
    "id": "himalayas-https-himalayas-app-companies-micro1-jobs-aircraft-and-naval-platform-sme",
    "title": "Aircraft and Naval Platform SME",
@@ -4505,6 +4536,21 @@
    "description": "Role Title: Aircraft and Naval Platform SME Role Type: Contractor Location: Remote micro1 is engaging Aircraft and Naval Platform SMEs to contribute their deep technical expertise in support of a high-impact customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. Scope of Work Provide authoritative technical input on aircraft, drones, avionics, and submarine systems based on hands-on experience with building, testing, maintaining, and operating complex platforms. Review, ",
    "country": "",
    "via": "Himalayas (himalayas.app)",
+   "firstSeen": "2026-12-17T20:33:42+00:00"
+  },
+  {
+   "source": "Freelance-Informatique",
+   "id": "freelance-informatique-mission-ingenieur-devsecops-automatisation-innovation-261126C007",
+   "title": "Ingénieur DevSecOps",
+   "company": "Freelance-Informatique",
+   "location": "Paris, Ile-de-France",
+   "contract": "CONTRACTOR",
+   "salary": "",
+   "remoteHint": false,
+   "published": "2026-11-26",
+   "url": "https://www.freelance-informatique.fr/mission-ingenieur-devsecops-automatisation-innovation-261126C007",
+   "description": "Nous recherchons un Ingénieur DevSecOps pour l'un de nos clients grand compte sur Paris. Démarrage : 15/12/2026 Descriptif Dans le cadre d'un projet stratégique de transformation IT au sein d'un grand acteur bancaire, nous recherchons un(e) Ingénieur DevSecOps / AppSec confirmé(e) pour accompagner l'industrialisation des pratiques de développement sécurisé et l'automatisation des chaînes de déploiement. Vos missions Au sein des équipes Innovation &amp;amp Development, vous interviendrez sur des enjeux majeurs de modernisation des plateformes de développement : Concevoir et automatiser des pipelines CI/CD sécurisés Développer des infrastructures as code (IaC) et des approches GitOps Intégrer ",
+   "country": "FR",
    "firstSeen": "2026-12-17T20:33:42+00:00"
   },
   {
@@ -7723,15 +7769,15 @@
   {
    "source": "Reed",
    "id": "reed-57654296",
-   "title": "SC Cleared Hashicorp Vault - Infrastructure Engineer",
+   "title": "Infrastructure Engineer Hashicorp Vault (SC Cleared)",
    "company": "VIQU IT Recruitment",
    "location": "London",
    "contract": "Contract",
-   "salary": "650.0–750.0 GBP",
+   "salary": "700.0–775.0 GBP",
    "remoteHint": false,
    "published": "07/12/2026",
-   "url": "https://www.reed.co.uk/jobs/sc-cleared-hashicorp-vault-infrastructure-engineer/57654296",
-   "description": "SC Cleared Hashicorp Vault – Infrastructure Engineer – Inside IR35 – London (Hybrid) - 650- 750 p/d Summary of Role: Build, configure, automate, test and support the enterprise HashiCorp Vault platform . The role is hands-on, covering Vault Enterprise infrastructure, PKI services, authentication and access controls, platform automation, monitoring and integration with consuming infrastructure and applications. Key Tasks Build, configure and main...",
+   "url": "https://www.reed.co.uk/jobs/infrastructure-engineer-hashicorp-vault-sc-cleared/57654296",
+   "description": "SC Cleared Infrastructure Engineer Hashicorp Vault – Inside IR35 – London (Hybrid) - 700- 775 p/d Summary of Role: Build, configure, automate, test and support the enterprise HashiCorp Vault platform . The role is hands-on, covering Vault Enterprise infrastructure, PKI services, authentication and access controls, platform automation, monitoring and integration with consuming infrastructure and applications. Key Tasks Build, configure and mainta...",
    "firstSeen": "2026-12-07T08:04:06+00:00"
   },
   {
@@ -8847,22 +8893,6 @@
    "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.&nbsp; ",
    "country": "",
-   "firstSeen": "2026-12-05T07:42:36+00:00"
-  },
-  {
-   "source": "Himalayas",
-   "id": "himalayas-https-himalayas-app-companies-high-5-games-jobs-b2b-technical-project-manager",
-   "title": "B2B Technical Project Manager",
-   "company": "High 5 Games",
-   "location": "97 countries incl. France · tz -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3",
-   "contract": "Contractor",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-04T22:04:07+00:00",
-   "url": "https://himalayas.app/companies/high-5-games/jobs/b2b-technical-project-manager?utm_source=api",
-   "description": "Location: Remote — open to candidates based anywhere in Europe or Latin America. Engagement: Independent Contractor Industry: iGaming / Real-Money Gaming / B2B Game Content &amp; Platform About the Role High 5 Games is seeking an experienced, detail-oriented B2B Technical Project Manager to lead delivery of our games and platform to regulated real-money operators and game aggregators. In this role, you will manage projects across our RGS (Remote Game Server) platform and our game content pipeline, from partner integrations and game deliveries to certification and production release. You will work every day with engineering, DevOps, and QA, and partner with Product and leadership to keep scop",
-   "country": "",
-   "via": "Himalayas (himalayas.app)",
    "firstSeen": "2026-12-05T07:42:36+00:00"
   },
   {
@@ -10120,6 +10150,21 @@
   },
   {
    "source": "Greenhouse",
+   "id": "greenhouse-dropbox-8356942",
+   "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+   "company": "dropbox",
+   "location": "Remote - Canada: Select locations",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-18T10:24:06-05:00",
+   "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942",
+   "description": "",
+   "country": "",
+   "firstSeen": "2026-11-13T01:04:07+00:00"
+  },
+  {
+   "source": "Greenhouse",
    "id": "greenhouse-dropbox-8356939",
    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
    "company": "dropbox",
@@ -10144,21 +10189,6 @@
    "remoteHint": true,
    "published": "2026-12-18T10:24:06-05:00",
    "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
-   "description": "",
-   "country": "",
-   "firstSeen": "2026-11-13T01:04:07+00:00"
-  },
-  {
-   "source": "Greenhouse",
-   "id": "greenhouse-dropbox-8356942",
-   "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-   "company": "dropbox",
-   "location": "Remote - Canada: Select locations",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-18T10:24:06-05:00",
-   "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942",
    "description": "",
    "country": "",
    "firstSeen": "2026-11-13T01:04:07+00:00"
@@ -10193,20 +10223,6 @@
   },
   {
    "source": "Reed",
-   "id": "reed-57562460",
-   "title": "Software Engineer",
-   "company": "Advanced Resource Managers Limited",
-   "location": "Newcastle Upon Tyne",
-   "contract": "Contract",
-   "salary": "60.0–70.0 GBP",
-   "remoteHint": false,
-   "published": "12/11/2026",
-   "url": "https://www.reed.co.uk/jobs/software-engineer/57562460",
-   "description": "Software Engineer 12 month contract Can be based in Newcastle or Guildford Offering up to 70ph Inside IR35 Do you have experience with Java? Do you have experience with Kubernetes or Red Hat OpenShift? Do you want to work with an industry-leading company? If your answer to these is yes, then this could be the role for you! As the Software Engineer, you will be working alongside a market-leading Defence and Aerospace company who are constantly gr...",
-   "firstSeen": "2026-11-12T16:48:04+00:00"
-  },
-  {
-   "source": "Reed",
    "id": "reed-57561773",
    "title": "Java Developer",
    "company": "Opus Recruitment Solutions Ltd",
@@ -10217,6 +10233,20 @@
    "published": "12/11/2026",
    "url": "https://www.reed.co.uk/jobs/java-developer/57561773",
    "description": "We are hiring for a multiple Java Developer role. Role : Java Developer Location: Multiple location, hybrid Type: Contract / FTC Role Overview We’re looking for an experienced Java Developer to join a high-performing engineering team delivering secure, scalable, enterprise-grade systems. You’ll be working on modernising platforms using Spring Boot/ Docker/ MongoDB and microservices architecture , deploying into cloud environments (AWS) , and con...",
+   "firstSeen": "2026-11-12T16:48:04+00:00"
+  },
+  {
+   "source": "Reed",
+   "id": "reed-57562460",
+   "title": "Software Engineer",
+   "company": "Advanced Resource Managers Limited",
+   "location": "Newcastle Upon Tyne",
+   "contract": "Contract",
+   "salary": "60.0–70.0 GBP",
+   "remoteHint": false,
+   "published": "12/11/2026",
+   "url": "https://www.reed.co.uk/jobs/software-engineer/57562460",
+   "description": "Software Engineer 12 month contract Can be based in Newcastle or Guildford Offering up to 70ph Inside IR35 Do you have experience with Java? Do you have experience with Kubernetes or Red Hat OpenShift? Do you want to work with an industry-leading company? If your answer to these is yes, then this could be the role for you! As the Software Engineer, you will be working alongside a market-leading Defence and Aerospace company who are constantly gr...",
    "firstSeen": "2026-11-12T16:48:04+00:00"
   },
   {
@@ -10542,21 +10572,6 @@
   },
   {
    "source": "Greenhouse",
-   "id": "greenhouse-dropbox-8280094",
-   "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-   "company": "dropbox",
-   "location": "Remote - Canada: Select locations",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-18T10:24:06-05:00",
-   "url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
-   "description": "",
-   "country": "",
-   "firstSeen": "2026-11-10T10:59:29+00:00"
-  },
-  {
-   "source": "Greenhouse",
    "id": "greenhouse-dropbox-8280093",
    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
    "company": "dropbox",
@@ -10566,6 +10581,21 @@
    "remoteHint": true,
    "published": "2026-12-18T10:24:06-05:00",
    "url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
+   "description": "",
+   "country": "",
+   "firstSeen": "2026-11-10T10:59:29+00:00"
+  },
+  {
+   "source": "Greenhouse",
+   "id": "greenhouse-dropbox-8280094",
+   "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+   "company": "dropbox",
+   "location": "Remote - Canada: Select locations",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-18T10:24:06-05:00",
+   "url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
    "description": "",
    "country": "",
    "firstSeen": "2026-11-10T10:59:29+00:00"

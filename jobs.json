@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-28T18:59:36+00:00",
+ "generatedAt": "2026-12-29T02:57:09+00:00",
  "apifyAt": "2026-12-28T06:25:07+00:00",
  "counts": {
+  "We Work Remotely": 162,
+  "Collective": 225,
   "Reed": 139,
   "Jobicy": 53,
-  "We Work Remotely": 161,
-  "Collective": 224,
   "Himalayas": 51,
   "Freelance-Informatique": 17,
   "RemoteOK": 10,
@@ -33,6 +33,37 @@
   "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
  ],
  "jobs": [
+  {
+   "source": "We Work Remotely",
+   "id": "weworkremotely-nvidia-engineering-manager-eda-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Engineering Manager – EDA Infrastructure",
+   "company": "NVIDIA",
+   "location": "USA Only",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "Mon, 28 Dec 2026 19:00:15 +0000",
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "description": "Headquarters: US, WA, Remote NVIDIA is seeking an Engineering Manager or Senior Engineering Manager to lead a team building and improving infrastructure for chip design, validation, and tapeout within our EDA organization. You will manage engineers, guide technical decisions, and deliver reliable infrastructure in a defined area. You will partner with silicon, platform, storage, networking, data platform, and operations teams, as well as external providers. Senior Engineering Manager candidates should bring experience leading more complex, related projects and coordinating dependencies across teams. Based on your experience and team needs, your primary focus will be one of the following area",
+   "country": "",
+   "firstSeen": "2026-12-29T02:57:09+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy7w033i5ngw01f22oj28dxs",
+   "title": "Data Engineer expert ",
+   "company": "SARIEL",
+   "location": "{\"fullNameEnglish\": \"92320 Châtillon, France\", \"fullNameFrench\": \"92320 Châtillon, France\"}",
+   "contract": "FREELANCE",
+   "salary": "< 600€ selon profil",
+   "remoteHint": true,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-28T23:07:04.533Z",
+   "url": "https://www.collective.work/job/data-engineer-expert-xvwm",
+   "description": "Bonjour, &nbsp; Nous recherchons pour notre client basé en région parisienne un Data Engineer &amp; Analyst senior (plus de 10 ans d’expérience). &nbsp; Objectif global - Développer Data Engineer &amp; Analytics &nbsp; Compétences techniques Azure - Confirmé - Important Databricks - Confirmé - Important Spark - Confirmé - Important Power BI - Confirmé - Important &nbsp; Connaissances linguistiques Français Courant (Impératif) &nbsp; Description détaillée 1 - Contexte Au sein de la Direction des SI Mutualisés, l’équipe DataLab intervient sur les périmètres Data et Analytics, dans le cadre du programme de transformation du SI de notre client. Vous intégrerez la Data Factory, un dispositif réun",
+   "country": "",
+   "firstSeen": "2026-12-29T02:57:09+00:00"
+  },
   {
    "source": "Reed",
    "id": "reed-57714255",
@@ -634,6 +665,20 @@
    "firstSeen": "2026-12-26T14:53:37+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57669559",
+   "title": "Nutanix Infrastructure Engineer",
+   "company": "VIQU IT Recruitment",
+   "location": "RH11RB",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
+   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
+   "firstSeen": "2026-12-26T05:50:11+00:00"
+  },
+  {
    "source": "Jobicy",
    "id": "jobicy-171695",
    "title": "Sr Data Platform Engineer",
@@ -676,20 +721,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers",
    "country": "",
-   "firstSeen": "2026-12-26T05:50:11+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57669559",
-   "title": "Nutanix Infrastructure Engineer",
-   "company": "VIQU IT Recruitment",
-   "location": "RH11RB",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
-   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on project role requiring strong Nutanix Prism Central ...",
    "firstSeen": "2026-12-26T05:50:11+00:00"
   },
   {
@@ -2551,21 +2582,6 @@
    "firstSeen": "2026-12-22T11:33:38+00:00"
   },
   {
-   "source": "Jobicy",
-   "id": "jobicy-163642",
-   "title": "Staff ML/AI Platform Engineer",
-   "company": "BetterHelp",
-   "location": "USA",
-   "contract": "Full-Time",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-22T02:38:16+00:00",
-   "url": "https://jobicy.com/jobs/163642-staff-ml-ai-platform-engineer",
-   "description": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. Our network of over 30,000&hellip;",
-   "country": "",
-   "firstSeen": "2026-12-22T11:33:38+00:00"
-  },
-  {
    "source": "We Work Remotely",
    "id": "weworkremotely-sumo-logic-regional-sales-director-west?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
    "title": "Regional Sales Director - West",
@@ -2653,6 +2669,21 @@
    "url": "https://www.freelance-informatique.fr/mission-developpeur-fullstack-java-angular-oriente-data-sur-aws-261222R001",
    "description": "Développeur Fullstack Java / Angular orienté Data (AWS), confirmé + 📍 Puteaux / La Défense (92) · 3j sur site /2 jours en TT · Mission longue (~3 ans) · Freelance, CDI ou portage Contexte Un grand organisme du secteur culturel renforce son équipe Data. L'équipe livre à la fois des produits de data engineering et de software engineering, sur AWS. Tu travailles sur un produit qui rapproche automatiquement de gros volumes de déclarations d'usage d'un catalogue d'œuvres. Tu travailles avec le PO, le Tech Lead et le System Architect, qui valide l'architecture. Tes missions Développer les fonctionnalités, du front au back, avec le PO et le Tech Lead Écrire les tests unitaires, d'intégration et de ",
    "country": "FR",
+   "firstSeen": "2026-12-22T11:33:38+00:00"
+  },
+  {
+   "source": "Jobicy",
+   "id": "jobicy-163642",
+   "title": "Staff ML/AI Platform Engineer",
+   "company": "BetterHelp",
+   "location": "USA",
+   "contract": "Full-Time",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-22T02:38:16+00:00",
+   "url": "https://jobicy.com/jobs/163642-staff-ml-ai-platform-engineer",
+   "description": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. Our network of over 30,000&hellip;",
+   "country": "",
    "firstSeen": "2026-12-22T11:33:38+00:00"
   },
   {
@@ -2880,6 +2911,20 @@
    "firstSeen": "2026-12-22T11:33:38+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57630869",
+   "title": "Junior Data Engineer",
+   "company": "Robert Half",
+   "location": "London",
+   "contract": "Contract",
+   "salary": "",
+   "remoteHint": false,
+   "published": "01/12/2026",
+   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
+   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
+   "firstSeen": "2026-12-22T02:08:00+00:00"
+  },
+  {
    "source": "Working Nomads",
    "id": "workingnomads-2115893",
    "title": "Senior Data Engineer",
@@ -2952,20 +2997,6 @@
    "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
    "description": "",
    "country": "",
-   "firstSeen": "2026-12-22T02:08:00+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57630869",
-   "title": "Junior Data Engineer",
-   "company": "Robert Half",
-   "location": "London",
-   "contract": "Contract",
-   "salary": "",
-   "remoteHint": false,
-   "published": "01/12/2026",
-   "url": "https://www.reed.co.uk/jobs/junior-data-engineer/57630869",
-   "description": "Robert Half Technology are assisting a growing London based PE-backed AI organisation to recruit a Junior Data Engineer to support the development of its go-to-market (GTM) data infrastructure. Working alongside an experienced Senior Data Engineer, you will help develop a centralised data platform, bringing together commercial, product and financial data to enable advanced analytics, predictive insights and AI-powered solutions. This is an early...",
    "firstSeen": "2026-12-22T02:08:00+00:00"
   },
   {
@@ -9376,21 +9407,6 @@
   },
   {
    "source": "Greenhouse",
-   "id": "greenhouse-dropbox-8328530",
-   "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-   "company": "dropbox",
-   "location": "Remote - Canada: Select locations",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-18T10:24:06-05:00",
-   "url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530",
-   "description": "",
-   "country": "",
-   "firstSeen": "2026-12-01T16:02:20+00:00"
-  },
-  {
-   "source": "Greenhouse",
    "id": "greenhouse-dropbox-8328529",
    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
    "company": "dropbox",
@@ -9400,6 +9416,21 @@
    "remoteHint": true,
    "published": "2026-12-18T10:24:06-05:00",
    "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+   "description": "",
+   "country": "",
+   "firstSeen": "2026-12-01T16:02:20+00:00"
+  },
+  {
+   "source": "Greenhouse",
+   "id": "greenhouse-dropbox-8328530",
+   "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+   "company": "dropbox",
+   "location": "Remote - Canada: Select locations",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-18T10:24:06-05:00",
+   "url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530",
    "description": "",
    "country": "",
    "firstSeen": "2026-12-01T16:02:20+00:00"
@@ -10281,6 +10312,21 @@
   },
   {
    "source": "Greenhouse",
+   "id": "greenhouse-dropbox-8356939",
+   "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+   "company": "dropbox",
+   "location": "Remote - Ireland",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "2026-12-18T10:24:06-05:00",
+   "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
+   "description": "",
+   "country": "",
+   "firstSeen": "2026-11-13T01:04:07+00:00"
+  },
+  {
+   "source": "Greenhouse",
    "id": "greenhouse-dropbox-8356941",
    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
    "company": "dropbox",
@@ -10305,21 +10351,6 @@
    "remoteHint": true,
    "published": "2026-12-18T10:24:06-05:00",
    "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942",
-   "description": "",
-   "country": "",
-   "firstSeen": "2026-11-13T01:04:07+00:00"
-  },
-  {
-   "source": "Greenhouse",
-   "id": "greenhouse-dropbox-8356939",
-   "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-   "company": "dropbox",
-   "location": "Remote - Ireland",
-   "contract": "",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-18T10:24:06-05:00",
-   "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
    "description": "",
    "country": "",
    "firstSeen": "2026-11-13T01:04:07+00:00"
@@ -10785,7 +10816,7 @@
    "contract": "",
    "salary": "",
    "remoteHint": true,
-   "published": "2026-12-28T07:15:27-05:00",
+   "published": "2026-12-28T19:17:58-05:00",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8157275",
    "description": "",
    "country": "",

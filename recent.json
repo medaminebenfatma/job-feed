@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-28T18:59:36+00:00",
+ "generatedAt": "2026-12-29T02:57:09+00:00",
  "windowDays": 3,
  "counts": {
+  "We Work Remotely": 162,
+  "Collective": 225,
   "Reed": 139,
   "Jobicy": 53,
-  "We Work Remotely": 161,
-  "Collective": 224,
   "Himalayas": 51,
   "Freelance-Informatique": 17,
   "RemoteOK": 10,
@@ -33,6 +33,37 @@
   "ATS boards not found (remove from ATS_BOARDS): lever/kraken, ashby/deel"
  ],
  "jobs": [
+  {
+   "source": "We Work Remotely",
+   "id": "weworkremotely-nvidia-engineering-manager-eda-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "title": "Engineering Manager – EDA Infrastructure",
+   "company": "NVIDIA",
+   "location": "USA Only",
+   "contract": "",
+   "salary": "",
+   "remoteHint": true,
+   "published": "Mon, 28 Dec 2026 19:00:15 +0000",
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "description": "Headquarters: US, WA, Remote NVIDIA is seeking an Engineering Manager or Senior Engineering Manager to lead a team building and improving infrastructure for chip design, validation, and tapeout within our EDA organization. You will manage engineers, guide technical decisions, and deliver reliable infrastructure in a defined area. You will partner with silicon, platform, storage, networking, data p",
+   "country": "",
+   "firstSeen": "2026-12-29T02:57:09+00:00"
+  },
+  {
+   "source": "Collective",
+   "id": "collective-cmy7w033i5ngw01f22oj28dxs",
+   "title": "Data Engineer expert ",
+   "company": "SARIEL",
+   "location": "{\"fullNameEnglish\": \"92320 Châtillon, France\", \"fullNameFrench\": \"92320 Châtillon, France\"}",
+   "contract": "FREELANCE",
+   "salary": "< 600€ selon profil",
+   "remoteHint": true,
+   "workPreferences": "[\"HYBRID\"]",
+   "published": "2026-12-28T23:07:04.533Z",
+   "url": "https://www.collective.work/job/data-engineer-expert-xvwm",
+   "description": "Bonjour, &nbsp; Nous recherchons pour notre client basé en région parisienne un Data Engineer &amp; Analyst senior (plus de 10 ans d’expérience). &nbsp; Objectif global - Développer Data Engineer &amp; Analytics &nbsp; Compétences techniques Azure - Confirmé - Important Databricks - Confirmé - Important Spark - Confirmé - Important Power BI - Confirmé - Important &nbsp; Connaissances linguistiques",
+   "country": "",
+   "firstSeen": "2026-12-29T02:57:09+00:00"
+  },
   {
    "source": "Reed",
    "id": "reed-57714255",
@@ -634,6 +665,20 @@
    "firstSeen": "2026-12-26T14:53:37+00:00"
   },
   {
+   "source": "Reed",
+   "id": "reed-57669559",
+   "title": "Nutanix Infrastructure Engineer",
+   "company": "VIQU IT Recruitment",
+   "location": "RH11RB",
+   "contract": "Contract",
+   "salary": "500.0–600.0 GBP",
+   "remoteHint": false,
+   "published": "10/12/2026",
+   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
+   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on pro",
+   "firstSeen": "2026-12-26T05:50:11+00:00"
+  },
+  {
    "source": "Jobicy",
    "id": "jobicy-171695",
    "title": "Sr Data Platform Engineer",
@@ -677,35 +722,6 @@
    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
    "country": "",
    "firstSeen": "2026-12-26T05:50:11+00:00"
-  },
-  {
-   "source": "Reed",
-   "id": "reed-57669559",
-   "title": "Nutanix Infrastructure Engineer",
-   "company": "VIQU IT Recruitment",
-   "location": "RH11RB",
-   "contract": "Contract",
-   "salary": "500.0–600.0 GBP",
-   "remoteHint": false,
-   "published": "10/12/2026",
-   "url": "https://www.reed.co.uk/jobs/nutanix-infrastructure-engineer/57669559",
-   "description": "Senior Nutanix Infrastructure Engineer Nutanix | Prism Central | Cisco Unified Edge | Networking Location: Brighton / Hybrid - 2-3 days per week onsite Contract: 6–12 months Start: ASAP The Nutanix Infrastructure Engineer Opportunity We are looking for an experienced Nutanix Infrastructure Engineer to support the implementation and configuration of a new Nutanix environment. This is a hands-on pro",
-   "firstSeen": "2026-12-26T05:50:11+00:00"
-  },
-  {
-   "source": "Jobicy",
-   "id": "jobicy-171524",
-   "title": "Senior Platform Engineer",
-   "company": "saas.group",
-   "location": "Europe",
-   "contract": "Full-Time",
-   "salary": "",
-   "remoteHint": true,
-   "published": "2026-12-25T13:17:18+00:00",
-   "url": "https://jobicy.com/jobs/171524-senior-platform-engineer-5",
-   "description": "This role is part of our Central Platform Engineering Team at saas.group. What is saas.group? Think of us as the driving catalyst behind your favorite software success stories. saas.group, established in 2017, is on a mission to turbocharge promising B2B SaaS ventures, unlocking their full potential. As a Software-as-a-Service portfolio powerhouse, we specialize in acquiring&hellip;",
-   "country": "",
-   "firstSeen": "2026-12-25T21:18:35+00:00"
   }
  ]
 }
